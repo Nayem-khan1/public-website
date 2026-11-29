@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   BlogPost,
   Course,
   CourseHighlightAnimation,
@@ -6,26 +6,8 @@
   TeamMember,
   Testimonial,
 } from "@/data/types";
-import { getApiBaseUrl } from "@/lib/env";
+import catalog from "@/data/demo-catalog.json";
 import type { Locale } from "@/lib/i18n/config";
-
-interface ApiEnvelope<T> {
-  success: boolean;
-  message: string;
-  data: T;
-}
-
-interface PaginationMeta {
-  page: number;
-  page_size: number;
-  total: number;
-  total_pages: number;
-}
-
-interface PaginatedResponse<T> {
-  items: T[];
-  pagination: PaginationMeta;
-}
 
 export interface PublicCourseRecord {
   id: string;
@@ -221,38 +203,9 @@ export interface PublicTestimonialRecord {
 export const DEFAULT_BLOG_IMAGE_URL =
   "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Astronomy+Pathshala+Blog";
 
-function buildUrl(pathname: string, query?: Record<string, string | number | undefined>): string {
-  const url = new URL(pathname.replace(/^\/+/, ""), `${getApiBaseUrl()}/`);
-
-  if (query) {
-    for (const [key, value] of Object.entries(query)) {
-      if (typeof value === "undefined") continue;
-      url.searchParams.set(key, String(value));
-    }
-  }
-
-  return url.toString();
-}
-
-async function fetchPublicApi<T>(
-  path: string,
-  query?: Record<string, string | number | undefined>,
-): Promise<T | null> {
-  try {
-    const response = await fetch(buildUrl(path, query), {
-      method: "GET",
-      next: { revalidate: 30 },
-    });
-
-    if (!response.ok) {
-      return null;
-    }
-
-    const payload = (await response.json()) as ApiEnvelope<T>;
-    return payload.data;
-  } catch {
-    return null;
-  }
+function paginate<T>(items: T[], page = 1, pageSize = 100): T[] {
+  const offset = (page - 1) * pageSize;
+  return items.slice(offset, offset + pageSize);
 }
 
 function toHeadline(value: string | undefined, fallback = ""): string {
@@ -486,32 +439,25 @@ export async function listPublicCourses(options?: {
   priceType?: "free" | "paid";
   popularOnly?: boolean;
 }): Promise<PublicCourseRecord[]> {
-  const data = await fetchPublicApi<PaginatedResponse<PublicCourseRecord>>("/courses", {
-    page: options?.page ?? 1,
-    page_size: options?.pageSize ?? 100,
-    lang: options?.lang ?? "en",
-    category_id: options?.categoryId,
-    price_type: options?.priceType,
-    popular_only: options?.popularOnly ? "true" : undefined,
-  });
-  return data?.items ?? [];
+  const courses = catalog.courses.filter((course) =>
+    (!options?.categoryId || course.category_id === options.categoryId) &&
+    (!options?.priceType || course.is_free === (options.priceType === "free")) &&
+    (!options?.popularOnly || course.is_popular),
+  );
+  return paginate(courses, options?.page, options?.pageSize);
 }
 
 export async function listPublicCourseCategories(
-  lang: Locale = "en",
+  _lang: Locale = "en",
 ): Promise<PublicCourseCategoryRecord[]> {
-  const data = await fetchPublicApi<PublicCourseCategoryRecord[]>(
-    "/course-categories",
-    { lang },
-  );
-  return data ?? [];
+  return catalog.categories;
 }
 
 export async function getPublicCourseBySlug(
   slug: string,
-  lang: Locale = "en",
+  _lang: Locale = "en",
 ): Promise<PublicCourseRecord | null> {
-  return fetchPublicApi<PublicCourseRecord>(`/courses/${slug}`, { lang });
+  return catalog.courses.find((course) => course.slug === slug) ?? null;
 }
 
 export async function getCourseCards(
@@ -590,25 +536,28 @@ export async function listPublicBlogs(options?: {
   lang?: Locale;
   category?: string;
 }): Promise<PublicBlogRecord[]> {
-  const data = await fetchPublicApi<PaginatedResponse<PublicBlogRecord>>("/blogs", {
-    page: options?.page ?? 1,
-    page_size: options?.pageSize ?? 100,
-    lang: options?.lang ?? "en",
-    category: options?.category,
-  });
-  return data?.items ?? [];
+  const blogs = catalog.blogs as PublicBlogRecord[];
+  return paginate(
+    blogs.filter((post) => !options?.category || post.category_slug === options.category),
+    options?.page,
+    options?.pageSize,
+  );
 }
 
 export async function listPublicBlogCategories(): Promise<PublicBlogCategoryRecord[]> {
-  const data = await fetchPublicApi<PublicBlogCategoryRecord[]>("/blog-categories");
-  return data ?? [];
+  return Array.from(new Map(catalog.blogs.map((post) => [post.category_slug, {
+    id: post.category_slug,
+    slug: post.category_slug,
+    title: post.category_name,
+    total_posts: catalog.blogs.filter((item) => item.category_slug === post.category_slug).length,
+  }])).values());
 }
 
 export async function getPublicBlogBySlug(
   slug: string,
-  lang: Locale = "en",
+  _lang: Locale = "en",
 ): Promise<PublicBlogRecord | null> {
-  return fetchPublicApi<PublicBlogRecord>(`/blogs/${slug}`, { lang });
+  return (catalog.blogs as PublicBlogRecord[]).find((post) => post.slug === slug) ?? null;
 }
 
 export async function getBlogCards(options?: {
@@ -652,19 +601,14 @@ export async function listPublicEvents(options?: {
   pageSize?: number;
   lang?: Locale;
 }): Promise<PublicEventRecord[]> {
-  const data = await fetchPublicApi<PaginatedResponse<PublicEventRecord>>("/events", {
-    page: options?.page ?? 1,
-    page_size: options?.pageSize ?? 100,
-    lang: options?.lang ?? "en",
-  });
-  return data?.items ?? [];
+  return paginate(catalog.events, options?.page, options?.pageSize);
 }
 
 export async function getPublicEventBySlug(
   slug: string,
-  lang: Locale = "en",
+  _lang: Locale = "en",
 ): Promise<PublicEventRecord | null> {
-  return fetchPublicApi<PublicEventRecord>(`/events/${slug}`, { lang });
+  return catalog.events.find((event) => event.slug === slug) ?? null;
 }
 
 export async function getEventCards(lang: Locale = "en"): Promise<Event[]> {
@@ -692,14 +636,7 @@ export async function listPublicInstructors(options?: {
   page?: number;
   pageSize?: number;
 }): Promise<PublicInstructorRecord[]> {
-  const data = await fetchPublicApi<PaginatedResponse<PublicInstructorRecord>>(
-    "/instructors",
-    {
-      page: options?.page ?? 1,
-      page_size: options?.pageSize ?? 100,
-    },
-  );
-  return data?.items ?? [];
+  return paginate(catalog.instructors, options?.page, options?.pageSize);
 }
 
 export async function listPublicTestimonials(options?: {
@@ -707,16 +644,7 @@ export async function listPublicTestimonials(options?: {
   pageSize?: number;
   lang?: Locale;
 }): Promise<PublicTestimonialRecord[]> {
-  const data = await fetchPublicApi<PaginatedResponse<PublicTestimonialRecord>>(
-    "/testimonials",
-    {
-      page: options?.page ?? 1,
-      page_size: options?.pageSize ?? 100,
-      lang: options?.lang ?? "en",
-    },
-  );
-
-  return data?.items ?? [];
+  return [];
 }
 
 export async function getTeamMembers(

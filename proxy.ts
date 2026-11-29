@@ -6,10 +6,12 @@ import {
   localeHeaderName,
 } from "@/lib/i18n/config";
 
+import { DEMO_STUDENT_TOKEN } from "@/lib/demo-session";
+
 const TOKEN_COOKIE_KEY = "ap_student_token";
 
 export function proxy(request: NextRequest) {
-  const token = request.cookies.get(TOKEN_COOKIE_KEY)?.value;
+  const hasDemoSession = request.cookies.get(TOKEN_COOKIE_KEY)?.value === DEMO_STUDENT_TOKEN;
   const { pathname, search } = request.nextUrl;
   const queryLocale = request.nextUrl.searchParams.get("lang");
   const cookieLocale = request.cookies.get(localeCookieName)?.value;
@@ -23,11 +25,11 @@ export function proxy(request: NextRequest) {
 
   let response: NextResponse;
 
-  if (pathname.startsWith("/dashboard") && !token) {
+  if (pathname.startsWith("/dashboard") && !hasDemoSession) {
     const loginUrl = new URL("/login", request.url);
     loginUrl.searchParams.set("next", `${pathname}${search}`);
     response = NextResponse.redirect(loginUrl);
-  } else if (pathname === "/login" && token) {
+  } else if (pathname === "/login" && hasDemoSession) {
     response = NextResponse.redirect(new URL("/dashboard", request.url));
   } else {
     response = NextResponse.next({

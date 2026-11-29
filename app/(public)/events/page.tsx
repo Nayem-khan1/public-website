@@ -138,9 +138,6 @@ async function EventCard({
         <div className="flex items-center gap-4">
           {!isPast ? (
             <>
-              <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-8">
-                {t("events.registerNow")}
-              </Button>
               <Button asChild variant="outline" className="rounded-full px-8">
                 <Link href={`/events/${event.slug}`}>{t("common.viewDetails")}</Link>
               </Button>
