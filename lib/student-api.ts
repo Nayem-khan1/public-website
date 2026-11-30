@@ -1,14 +1,10 @@
 import type { Locale } from "@/lib/i18n/config";
-import { getApiBaseUrl } from "@/lib/env";
+import catalog from "@/data/demo-catalog.json";
+import { DEMO_STUDENT_EMAIL, DEMO_STUDENT_PASSWORD, DEMO_STUDENT_TOKEN } from "@/lib/demo-session";
 
 const TOKEN_STORAGE_KEY = "ap_student_token";
 const TOKEN_COOKIE_KEY = "ap_student_token";
-
-interface ApiEnvelope<T> {
-  success: boolean;
-  message: string;
-  data: T;
-}
+const STATE_KEY = "ap_student_demo_v1";
 
 export interface StudentSessionUser {
   id: string;
@@ -23,8 +19,6 @@ export interface StudentLoginResponse {
   token: string;
   user: StudentSessionUser;
 }
-
-export type StudentRegisterResponse = StudentLoginResponse;
 
 export interface StudentProfile {
   id: string;
@@ -292,31 +286,10 @@ export interface StudentQuizSubmissionResponse extends StudentLessonMutationResp
   };
 }
 
-export interface CompleteLessonResponse {
-  completed_lesson_id: string | null;
-  completed_lesson_title: string | null;
-  progress_percent: number;
-  is_course_completed: boolean;
-  enrollment: Record<string, unknown>;
-}
-
-function buildUrl(pathname: string, query?: Record<string, string | undefined>): string {
-  const url = new URL(pathname.replace(/^\/+/, ""), `${getApiBaseUrl()}/`);
-
-  if (query) {
-    for (const [key, value] of Object.entries(query)) {
-      if (!value) continue;
-      url.searchParams.set(key, value);
-    }
-  }
-
-  return url.toString();
-}
-
 export function getStudentAccessToken(): string | null {
   if (typeof window === "undefined") return null;
   const token = window.localStorage.getItem(TOKEN_STORAGE_KEY);
-  return token && token.trim() ? token : null;
+  return token === DEMO_STUDENT_TOKEN ? token : null;
 }
 
 export function setStudentSession(token: string): void {
@@ -335,288 +308,393 @@ export function clearStudentSession(): void {
   window.dispatchEvent(new Event("ap-student-session-change"));
 }
 
-async function requestApi<T>(
-  path: string,
-  init: RequestInit = {},
-  options: {
-    auth?: boolean;
-    token?: string;
-    query?: Record<string, string | undefined>;
-  } = {},
-): Promise<T> {
-  const requireAuth = options.auth ?? false;
-  const token = options.token ?? getStudentAccessToken();
+type DemoCourse = (typeof catalog.courses)[number];
+type DemoLesson = DemoCourse["curriculum"][number]["lessons"][number];
+type LessonProgress = StudentRoadmapLesson["progress"];
+type DemoState = {
+  profile: { name: string; phone: string };
+  enrolled: string[];
+  progress: Record<string, LessonProgress>;
+};
 
-  if (requireAuth && !token) {
-    throw new Error("Please log in to continue");
-  }
+function getState(token = getStudentAccessToken()): DemoState {
+  if (token !== DEMO_STUDENT_TOKEN) throw new Error("Please log in to continue");
 
-  const headers = new Headers(init.headers);
-  if (!headers.has("Content-Type") && init.body && !(init.body instanceof FormData)) {
-    headers.set("Content-Type", "application/json");
-  }
-
-  if (requireAuth && token) {
-    headers.set("Authorization", `Bearer ${token}`);
-  }
-
-  const response = await fetch(buildUrl(path, options.query), {
-    ...init,
-    headers,
-    credentials: "include",
-    cache: "no-store",
-  });
-
-  let payload: ApiEnvelope<T> | null = null;
-  try {
-    payload = (await response.json()) as ApiEnvelope<T>;
-  } catch {
-    payload = null;
-  }
-
-  if (!response.ok) {
-    throw new Error(payload?.message || "Request failed");
-  }
-
-  if (!payload) {
-    throw new Error("Invalid API response");
-  }
-
-  return payload.data;
+  const saved = window.localStorage.getItem(STATE_KEY);
+  if (saved) return JSON.parse(saved) as DemoState;
+  return {
+    profile: { name: "Student 1", phone: "" },
+    enrolled: catalog.courses.slice(0, 1).map((course) => course.id),
+    progress: {},
+  };
 }
 
-export async function loginStudent(input: {
-  email: string;
-  password: string;
-}): Promise<StudentLoginResponse> {
-  return requestApi<StudentLoginResponse>("/auth/login", {
-    method: "POST",
-    body: JSON.stringify(input),
-  });
+function saveState(state: DemoState) {
+  window.localStorage.setItem(STATE_KEY, JSON.stringify(state));
 }
 
-export async function registerStudent(input: {
-  name: string;
-  email: string;
-  password: string;
-  phone?: string;
-}): Promise<StudentRegisterResponse> {
-  return requestApi<StudentRegisterResponse>("/auth/register", {
-    method: "POST",
-    body: JSON.stringify(input),
-  });
+function findCourse(courseId: string) {
+  const course = catalog.courses.find(({ id, slug }) => id === courseId || slug === courseId);
+  if (!course) throw new Error("Course not found");
+  return course;
 }
 
-export async function forgotStudentPassword(email: string): Promise<void> {
-  await requestApi<null>("/auth/forgot-password", {
-    method: "POST",
-    body: JSON.stringify({ email }),
-  });
+function localize(item: { title_en: string; title_bn: string }, lang: Locale) {
+  return lang === "bn" ? item.title_bn : item.title_en;
 }
 
-export async function verifyStudentOtp(input: {
-  email: string;
-  otp: string;
-}): Promise<{
-  reset_token: string;
-  expires_in_minutes: number;
-}> {
-  return requestApi("/auth/verify-otp", {
-    method: "POST",
-    body: JSON.stringify(input),
-  });
+function courseOverview(course: DemoCourse, state: DemoState, lang: Locale): StudentCourse {
+  const lessons = course.curriculum.flatMap((module) => module.lessons);
+  const completed = lessons.filter((lesson) => state.progress[lesson.id]?.lesson_completed);
+  const current = lessons.find((lesson) => !state.progress[lesson.id]?.lesson_completed);
+  const currentModule = course.curriculum.find((module) => module.lessons.some(({ id }) => id === current?.id));
+  const lastCompleted = completed.at(-1);
+  return {
+    enrollment_id: course.id,
+    course_id: course.id,
+    slug: course.slug,
+    title: localize(course, lang),
+    thumbnail: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80",
+    duration: course.duration,
+    total_lessons: lessons.length,
+    completed_lessons_count: completed.length,
+    remaining_lessons: lessons.length - completed.length,
+    progress_percent: lessons.length ? Math.round(completed.length * 100 / lessons.length) : 0,
+    status: current ? "active" : "completed",
+    access_status: "active",
+    last_activity_at: lastCompleted ? state.progress[lastCompleted.id].completed_at ?? "" : "",
+    current_lesson_id: current?.id ?? null,
+    current_lesson_title: current ? localize(current, lang) : null,
+    current_module_title: currentModule ? localize(currentModule, lang) : null,
+    last_completed_lesson_title: lastCompleted ? localize(lastCompleted, lang) : null,
+  };
 }
 
-export async function resetStudentPassword(input: {
-  email: string;
-  newPassword: string;
-  resetToken: string;
-}): Promise<void> {
-  await requestApi<null>(
-    "/auth/reset-password",
-    {
-      method: "POST",
-      headers: {
-        "x-reset-token": input.resetToken,
-      },
-      body: JSON.stringify({
-        email: input.email,
-        newPassword: input.newPassword,
-        reset_token: input.resetToken,
-      }),
-    },
-    { auth: false },
-  );
+function lessonProgress(state: DemoState, lesson: DemoLesson, moduleId: string): LessonProgress {
+  return state.progress[lesson.id] ?? {
+    lesson_id: lesson.id,
+    module_id: moduleId,
+    video_watch_percent: 0,
+    video_completed: false,
+    quiz_completed: false,
+    quiz_score: 0,
+    note_completed: false,
+    lesson_completed: false,
+    current_step: "video",
+    completed_at: null,
+  };
+}
+
+export async function loginStudent(input: { email: string; password: string }): Promise<StudentLoginResponse> {
+  if (input.email.trim().toLowerCase() !== DEMO_STUDENT_EMAIL || input.password !== DEMO_STUDENT_PASSWORD) {
+    throw new Error("Use the demo email and password shown on this page.");
+  }
+  const { profile } = getState(DEMO_STUDENT_TOKEN);
+  return {
+    token: DEMO_STUDENT_TOKEN,
+    access_token: DEMO_STUDENT_TOKEN,
+    refresh_token: "",
+    user: { id: "demo-student", name: profile.name, email: DEMO_STUDENT_EMAIL, role: "student" },
+  };
 }
 
 export async function getStudentProfile(token?: string): Promise<StudentProfile> {
-  return requestApi<StudentProfile>("/student/profile", {}, { auth: true, token });
+  const state = getState(token);
+  return {
+    id: "demo-student",
+    email: DEMO_STUDENT_EMAIL,
+    ...state.profile,
+    role: "student",
+    status: "active",
+    avatar: "",
+    enrolled_courses_count: state.enrolled.length,
+  };
 }
 
-export async function updateStudentProfile(
-  input: {
-    name?: string;
-    phone?: string;
-  },
-  token?: string,
-): Promise<StudentProfile> {
-  return requestApi<StudentProfile>(
-    "/student/profile",
-    {
-      method: "PATCH",
-      body: JSON.stringify(input),
-    },
-    { auth: true, token },
-  );
+export async function updateStudentProfile(input: { name?: string; phone?: string }, token?: string) {
+  const state = getState(token);
+  if (input.name !== undefined) state.profile.name = input.name;
+  if (input.phone !== undefined) state.profile.phone = input.phone;
+  saveState(state);
+  return getStudentProfile(token);
 }
 
-export async function getStudentDashboard(
-  token?: string,
-  lang: Locale = "en",
-): Promise<StudentDashboardData> {
-  return requestApi<StudentDashboardData>("/student/dashboard", {}, {
-    auth: true,
-    token,
-    query: { lang },
+export async function getStudentCourses(token?: string, lang: Locale = "en") {
+  const state = getState(token);
+  return state.enrolled.map((id) => courseOverview(findCourse(id), state, lang));
+}
+
+export async function getStudentDashboard(token?: string, lang: Locale = "en"): Promise<StudentDashboardData> {
+  const profile = await getStudentProfile(token);
+  const courses = await getStudentCourses(token, lang);
+  const completed = courses.reduce((sum, course) => sum + course.completed_lessons_count, 0);
+  const total = courses.reduce((sum, course) => sum + course.total_lessons, 0);
+  const completionDates = Object.values(getState(token).progress).map((progress) => progress.completed_at?.slice(0, 10));
+  const activity = Array.from({ length: 7 }, (_, index) => {
+    const date = new Date(Date.now() - (6 - index) * 86400000).toISOString().slice(0, 10);
+    const count = completionDates.filter((completedAt) => completedAt === date).length;
+    return { date, login_count: 0, lesson_completion_count: count, total_count: count, is_active: count > 0 };
   });
-}
-
-export async function getStudentCourses(
-  token?: string,
-  lang: Locale = "en",
-): Promise<StudentCourse[]> {
-  return requestApi<StudentCourse[]>("/student/courses", {}, {
-    auth: true,
-    token,
-    query: { lang },
-  });
-}
-
-export async function getStudentCourseRoadmap(
-  courseId: string,
-  token?: string,
-  lang: Locale = "en",
-): Promise<StudentCourseRoadmapData> {
-  return requestApi<StudentCourseRoadmapData>(`/student/courses/${courseId}/roadmap`, {}, {
-    auth: true,
-    token,
-    query: { lang },
-  });
-}
-
-export async function enrollInCourse(
-  courseId: string,
-  input: {
-    coupon_code?: string;
-  } = {},
-  token?: string,
-): Promise<StudentEnrollResponse> {
-  return requestApi<StudentEnrollResponse>(
-    `/student/courses/${courseId}/enroll`,
-    {
-      method: "POST",
-      body: JSON.stringify(input),
+  let streak = 0;
+  for (const day of [...activity].reverse()) {
+    if (!day.is_active) break;
+    streak++;
+  }
+  return {
+    student: { id: profile.id, name: profile.name, email: profile.email },
+    stats: {
+      enrolled_courses: courses.length,
+      completed_courses: courses.filter((course) => course.status === "completed").length,
+      total_lessons_completed: completed,
+      total_lessons: total,
+      completion_rate: total ? Math.round(completed * 100 / total) : 0,
+      issued_certificates: 1,
+      current_streak: streak,
     },
-    { auth: true, token },
-  );
+    activity_last_7_days: activity,
+    enrolled_courses: courses,
+    upcoming_lessons: courses.flatMap((course) => course.current_lesson_id && course.current_lesson_title ? [{
+      course_id: course.course_id,
+      course_title: course.title,
+      lesson_id: course.current_lesson_id,
+      lesson_title: course.current_lesson_title,
+      order_no: course.completed_lessons_count + 1,
+    }] : []),
+  };
 }
 
-export async function previewCoursePricing(
-  courseId: string,
-  input: {
-    coupon_code?: string;
-  } = {},
-): Promise<StudentCoursePricingPreview> {
-  return requestApi<StudentCoursePricingPreview>(`/public/courses/${courseId}/pricing`, {
-    method: "POST",
-    body: JSON.stringify(input),
+export async function getStudentCourseRoadmap(courseId: string, token?: string, lang: Locale = "en"): Promise<StudentCourseRoadmapData> {
+  const state = getState(token);
+  const course = findCourse(courseId);
+  if (!state.enrolled.includes(course.id)) throw new Error("Enroll to open this course.");
+  const overview = courseOverview(course, state, lang);
+  const modules = course.curriculum.map((module): StudentRoadmapModule => {
+    const lessons = module.lessons.map((lesson): StudentRoadmapLesson => {
+      const progress = lessonProgress(state, lesson, module.id);
+      const current = lesson.id === overview.current_lesson_id;
+      const unlocked = current || progress.lesson_completed;
+      return {
+        id: lesson.id,
+        title: localize(lesson, lang),
+        order_no: lesson.order_no,
+        module_id: module.id,
+        status: progress.lesson_completed ? "completed" : current ? "current" : "locked",
+        is_unlocked: unlocked,
+        progress,
+        contents: lesson.contents.flatMap((content, index): StudentLessonContent[] => {
+          if (content.type !== "video" && content.type !== "quiz" && content.type !== "pdf") return [];
+          const step = content.type === "pdf" ? "note" : content.type;
+          const done = step === "video" ? progress.video_completed : step === "quiz" ? progress.quiz_completed : progress.note_completed;
+          const available = unlocked && (done || step === progress.current_step);
+          const video = content.video_data;
+          const pdf = content.pdf_data;
+          const quiz = content.quiz_data;
+          return [{
+            id: `${lesson.id}-content-${index + 1}`,
+            type: content.type,
+            order_no: index + 1,
+            unlock_condition: index === 0 ? "auto_unlock" : "after_previous_completed",
+            is_preview: lesson.is_preview,
+            status: done ? "completed" : available ? "available" : "locked",
+            is_unlocked: available,
+            is_completed: done,
+            video: video ? { url: video.url, duration: "duration" in video ? video.duration : "", provider: "youtube", thumbnail: "" } : null,
+            pdf: pdf ? { title: localize(pdf, lang), file_url: pdf.file_url, downloadable: pdf.downloadable } : null,
+            quiz: quiz ? {
+              title: quiz.title,
+              time_limit: quiz.time_limit,
+              pass_mark: quiz.pass_mark,
+              questions: quiz.questions.map((question) => ({
+                id: question.id,
+                question: lang === "bn" ? question.question_bn : question.question_en,
+                question_type: question.question_type as NonNullable<StudentLessonContent["quiz"]>["questions"][number]["question_type"],
+                options: question.options,
+                explanation: lang === "bn" ? question.explanation_bn : question.explanation_en,
+              })),
+            } : null,
+          }];
+        }),
+      };
+    });
+    const completed = lessons.filter((lesson) => lesson.status === "completed").length;
+    return {
+      id: module.id,
+      title: localize(module, lang),
+      order_no: module.order_no,
+      total_lessons: lessons.length,
+      completed_lessons_count: completed,
+      progress_percent: lessons.length ? Math.round(completed * 100 / lessons.length) : 0,
+      status: completed === lessons.length ? "completed" : lessons.some((lesson) => lesson.status === "current") ? "current" : "locked",
+      lessons,
+    };
   });
-}
-
-export async function updateStudentLessonVideoProgress(
-  courseId: string,
-  lessonId: string,
-  watchPercent: number,
-  token?: string,
-): Promise<StudentLessonMutationResponse> {
-  return requestApi<StudentLessonMutationResponse>(
-    `/student/courses/${courseId}/lessons/${lessonId}/video-progress`,
-    {
-      method: "PATCH",
-      body: JSON.stringify({ watch_percent: watchPercent }),
+  const current = modules.flatMap((module) => module.lessons).find((lesson) => lesson.id === overview.current_lesson_id);
+  return {
+    course: { ...overview, subtitle: lang === "bn" ? course.subtitle_bn : course.subtitle_en },
+    summary: {
+      total_modules: modules.length,
+      completed_modules: modules.filter((module) => module.status === "completed").length,
+      total_lessons: overview.total_lessons,
+      completed_lessons: overview.completed_lessons_count,
+      current_lesson_id: overview.current_lesson_id,
+      next_lesson: current ? {
+        id: current.id, title: current.title, order_no: current.order_no,
+        module_id: current.module_id, module_title: overview.current_module_title ?? "",
+      } : null,
     },
-    { auth: true, token },
-  );
+    modules,
+  };
 }
 
-export async function submitStudentLessonQuiz(
-  courseId: string,
-  lessonId: string,
-  answers: Record<string, string[]>,
-  token?: string,
-): Promise<StudentQuizSubmissionResponse> {
-  return requestApi<StudentQuizSubmissionResponse>(
-    `/student/courses/${courseId}/lessons/${lessonId}/submit-quiz`,
-    {
-      method: "POST",
-      body: JSON.stringify({ answers }),
+export async function previewCoursePricing(courseId: string, input: { coupon_code?: string } = {}): Promise<StudentCoursePricingPreview> {
+  const { id, title_en, title_bn, is_free, price, discount_price } = findCourse(courseId);
+  const original = is_free ? 0 : price;
+  const subtotal = discount_price > 0 && discount_price < original ? discount_price : original;
+  const code = input.coupon_code?.trim().toUpperCase();
+  if (code && code !== "ASTRO10") throw new Error("Invalid demo coupon code.");
+  const couponDiscount = code ? Math.round(subtotal * 0.1) : 0;
+  return {
+    course: { id, title_en, title_bn, is_free, price, discount_price },
+    pricing: {
+      currency: "BDT",
+      original_amount: original,
+      course_discount_amount: original - subtotal,
+      subtotal_amount: subtotal,
+      coupon_discount_amount: couponDiscount,
+      manual_discount_amount: 0,
+      final_amount: subtotal - couponDiscount,
+      applied_coupon: code ? { id: "astro10", code, discount_type: "percentage", discount_value: 10, minimum_purchase_amount: 0 } : null,
     },
-    { auth: true, token },
-  );
+  };
 }
 
-export async function completeStudentLessonNote(
-  courseId: string,
-  lessonId: string,
-  token?: string,
-): Promise<StudentLessonMutationResponse> {
-  return requestApi<StudentLessonMutationResponse>(
-    `/student/courses/${courseId}/lessons/${lessonId}/complete-note`,
-    {
-      method: "POST",
+export async function enrollInCourse(courseId: string, input: { coupon_code?: string } = {}, token?: string): Promise<StudentEnrollResponse> {
+  const state = getState(token);
+  const { course, pricing } = await previewCoursePricing(courseId, input);
+  const enrolled = state.enrolled.includes(course.id);
+  if (!enrolled) {
+    state.enrolled.push(course.id);
+    saveState(state);
+  }
+  return { payment_required: false, already_enrolled: enrolled, pricing, enrollment: { id: course.id } };
+}
+
+function getLessonAction(courseId: string, lessonId: string, token?: string) {
+  const state = getState(token);
+  const course = findCourse(courseId);
+  const overview = courseOverview(course, state, "en");
+  const courseModule = course.curriculum.find((item) => item.lessons.some(({ id }) => id === lessonId));
+  const lesson = courseModule?.lessons.find(({ id }) => id === lessonId);
+  if (!courseModule || !lesson || !state.enrolled.includes(course.id)) throw new Error("Lesson not found.");
+  const progress = { ...lessonProgress(state, lesson, courseModule.id) };
+  if (overview.current_lesson_id !== lessonId && !progress.lesson_completed) throw new Error("Complete the earlier lessons first.");
+  return { state, course, lesson, progress };
+}
+
+function saveProgress({ state, course, lesson, progress }: ReturnType<typeof getLessonAction>): StudentLessonMutationResponse {
+  const types = lesson.contents.map((content) => content.type);
+  if (!types.includes("video")) progress.video_completed = true;
+  if (!types.includes("quiz")) progress.quiz_completed = true;
+  if (!types.includes("pdf")) progress.note_completed = true;
+  progress.current_step = !progress.video_completed ? "video"
+    : !progress.quiz_completed ? "quiz" : !progress.note_completed ? "note" : "completed";
+  progress.lesson_completed = progress.current_step === "completed";
+  if (progress.lesson_completed) progress.completed_at ??= new Date().toISOString();
+  state.progress[lesson.id] = progress;
+  saveState(state);
+  const overview = courseOverview(course, state, "en");
+  return {
+    current_step: progress.current_step,
+    progress,
+    course: {
+      progress_percent: overview.progress_percent,
+      total_lessons: overview.total_lessons,
+      completed_lessons_count: overview.completed_lessons_count,
+      is_course_completed: overview.status === "completed",
     },
-    { auth: true, token },
-  );
+  };
 }
 
-export async function getStudentCertificates(
-  token?: string,
-  lang: Locale = "en",
-): Promise<StudentCertificate[]> {
-  return requestApi<StudentCertificate[]>("/student/certificates", {}, {
-    auth: true,
-    token,
-    query: { lang },
+export async function updateStudentLessonVideoProgress(courseId: string, lessonId: string, watchPercent: number, token?: string) {
+  const action = getLessonAction(courseId, lessonId, token);
+  action.progress.video_watch_percent = Math.max(action.progress.video_watch_percent, Math.min(100, watchPercent));
+  action.progress.video_completed = action.progress.video_watch_percent >= 100;
+  return saveProgress(action);
+}
+
+export async function submitStudentLessonQuiz(courseId: string, lessonId: string, answers: Record<string, string[]>, token?: string): Promise<StudentQuizSubmissionResponse> {
+  const action = getLessonAction(courseId, lessonId, token);
+  if (!action.progress.video_completed) throw new Error("Finish the video first.");
+  const cards = action.lesson.contents.flatMap(({ quiz_data: quiz }, index) => {
+    if (!quiz) return [];
+    const correct = quiz.questions.filter((question) => {
+      const selected = answers[question.id] ?? [];
+      return selected.length === 1 && selected[0] === question.correct_answer;
+    }).length;
+    const percent = quiz.questions.length ? Math.round(100 * correct / quiz.questions.length) : 100;
+    return [{
+      content_id: `${lessonId}-content-${index + 1}`,
+      title: quiz.title,
+      correct_count: correct,
+      total_questions: quiz.questions.length,
+      percent,
+      pass_mark: quiz.pass_mark,
+      passed: percent >= quiz.pass_mark,
+    }];
   });
+  if (!cards.length) throw new Error("This lesson has no quiz.");
+  const correct = cards.reduce((sum, card) => sum + card.correct_count, 0);
+  const total = cards.reduce((sum, card) => sum + card.total_questions, 0);
+  const percent = total ? Math.round(100 * correct / total) : 100;
+  const passMark = cards[0].pass_mark;
+  action.progress.quiz_completed = true;
+  action.progress.quiz_score = percent;
+  return {
+    ...saveProgress(action),
+    quiz: { correct_count: correct, total_questions: total, percent, pass_mark: passMark, passed: percent >= passMark, cards },
+  };
 }
 
-export async function downloadStudentCertificate(
-  certificateId: string,
-  token?: string,
-): Promise<StudentCertificateDownload> {
-  return requestApi<StudentCertificateDownload>(
-    `/student/certificates/${certificateId}/download`,
-    {},
-    { auth: true, token },
-  );
+export async function completeStudentLessonNote(courseId: string, lessonId: string, token?: string) {
+  const action = getLessonAction(courseId, lessonId, token);
+  if (!action.progress.quiz_completed) throw new Error("Finish the quiz first.");
+  action.progress.note_completed = true;
+  return saveProgress(action);
+}
+
+export async function getStudentCertificates(token?: string, lang: Locale = "en"): Promise<StudentCertificate[]> {
+  getState(token);
+  const course = catalog.courses[0];
+  return [{
+    id: "demo-certificate",
+    certificate_no: "APS-CERT-SEED-001",
+    course_id: course.id,
+    course_title: localize(course, lang),
+    issued_at: "2026-11-29T00:00:00.000Z",
+    verification_status: "verified",
+    downloadable: false,
+  }];
+}
+
+export async function downloadStudentCertificate(_certificateId: string, token?: string): Promise<StudentCertificateDownload> {
+  getState(token);
+  throw new Error("Certificate downloads are unavailable in this demo.");
 }
 
 export async function getStudentOrders(token?: string): Promise<StudentOrder[]> {
-  return requestApi<StudentOrder[]>("/student/orders", {}, {
-    auth: true,
-    token,
-  });
-}
-
-export async function completeNextLesson(
-  courseId: string,
-  token?: string,
-): Promise<CompleteLessonResponse> {
-  return requestApi<CompleteLessonResponse>(
-    `/student/courses/${courseId}/complete-next-lesson`,
-    {
-      method: "POST",
-    },
-    { auth: true, token },
-  );
+  getState(token);
+  const course = catalog.courses[0];
+  return [{
+    id: "demo-order",
+    invoice: "BKASH-SEED-1",
+    trx_id: "BKASH-SEED-1",
+    payment_id: "mock_BKASH-SEED-1",
+    course_id: course.id,
+    course_name: course.title_en,
+    amount: course.price,
+    gateway: "bKash",
+    status: "pending",
+    submitted_at: "2026-11-29T00:00:00.000Z",
+    manually_verified_by: null,
+  }];
 }

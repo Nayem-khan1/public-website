@@ -12,7 +12,7 @@ import {
   previewCoursePricing,
   type StudentPricingSummary,
 } from "@/lib/student-api";
-import { Tag, ShieldCheck, ArrowRight, CheckCircle2 } from "lucide-react";
+import { Tag, ArrowRight, CheckCircle2 } from "lucide-react";
 
 interface CheckoutClientProps {
   courseId: string;
@@ -178,16 +178,7 @@ export function CheckoutClient({
         setPricing(result.pricing);
       }
 
-      if (result.payment_required && result.payment?.bkash_url) {
-        window.location.href = result.payment.bkash_url;
-        return;
-      }
-
-      if (result.already_enrolled) {
-        router.push(`/dashboard/courses/${courseSlug}`);
-      } else {
-        router.push(`/payment/success?enrollment_id=${result.enrollment?.id || ""}`);
-      }
+      router.push(`/dashboard/courses/${courseSlug}`);
     } catch (err) {
       const message =
         err instanceof Error ? err.message : t("courseDetails.enrollmentFailed");
@@ -291,15 +282,14 @@ export function CheckoutClient({
         >
           {loading ? t("courseDetails.processing") : (
             <span className="flex items-center justify-center gap-2">
-              {t("courseDetails.enrollNow")}
+              {locale === "bn" ? "ডেমো কোর্সে ভর্তি হোন" : "Enroll in demo course"}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </span>
           )}
         </Button>
         
         <p className="mt-4 text-xs text-slate-500 text-center flex items-center justify-center gap-1.5">
-          <ShieldCheck className="w-4 h-4 text-emerald-600" />
-          Secure encrypted payment
+          {locale === "bn" ? "ডেমোতে কোনো টাকা কাটা হবে না।" : "Demo checkout. No payment is collected."}
         </p>
 
         {error && <p className="mt-4 text-sm text-rose-600 bg-rose-50 p-3 rounded-xl border border-rose-100">{error}</p>}

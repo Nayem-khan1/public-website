@@ -1,53 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Astronomy Pathshala
 
-## Environment
+A bilingual Next.js LMS portfolio demo with a public course catalog, blog, events, and a student dashboard. Course content and curriculum come from the LMS seed data in `data/demo-catalog.json`.
 
-Create a local env file before running the app:
-
-```bash
-cp .env.example .env.local
-```
-
-Required variables:
-
-- `NEXT_PUBLIC_APP_ENV`: `development`, `staging`, or `production`.
-- `NEXT_PUBLIC_SITE_URL`: canonical public website URL used for SEO metadata.
-- `NEXT_PUBLIC_API_BASE_URL`: browser-visible backend API URL, usually `https://api.example.com/api/v1`.
-- `API_BASE_URL`: optional server-only API URL for SSR/SSG fetches.
-
-Production builds fail fast when `NEXT_PUBLIC_APP_ENV=production` and the public site/API URLs are missing or not HTTPS.
-
-## Getting Started
-
-First, run the development server:
+## Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Student demo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open `/login` and use the prefilled demo credentials.
 
-## Learn More
+- Email `student1@astronomypathshala.com`
+- Password `Student@123`
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Demo enrollment, lesson progress, and profile changes are stored in the current browser. Checkout simulates enrollment. The included certificate is a display sample.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Import this repository and select the Next.js framework preset. If importing a parent repository that tracks this folder, set the root directory to `public-website`. The build command is `npm run build`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The demo uses local data and needs no backend credentials. Set `NEXT_PUBLIC_SITE_URL` to the canonical URL if using a custom domain. Vercel's deployment URL is used by default.

@@ -1,0 +1,3258 @@
+{
+  "courses": [
+    {
+      "title_en": "Basic Astronomy Crash Course | Level-01",
+      "title_bn": "বেসিক অ্যাস্ট্রোনমি ক্র্যাশ কোর্স | লেভেল-০১",
+      "subtitle_en": "Start your astronomy journey with zero prior background.",
+      "subtitle_bn": "কোনো পূর্ব অভিজ্ঞতা ছাড়াই জ্যোতির্বিজ্ঞানের যাত্রা শুরু করুন।",
+      "slug": "basic-astronomy-crash-course-level-01",
+      "category_slug": "astronomy",
+      "intro_video_url": "https://youtu.be/0uiqW6CyaeU",
+      "description_en": "No matter your background, if the night sky makes you curious this course is for you. This beginner-friendly course explains astronomy fundamentals in simple language and helps you build a strong base in a short time.",
+      "description_bn": "আপনার ব্যাকগ্রাউন্ড যেকোনো বিষয়ের হতে পারে কিন্তু আপনাকে অবশ্যই রাতের আকাশের দিকে তাকালে একবার হলেও এই মহাবিশ্ব সম্পর্কে ভাবায়, তাইনা? মনে জাগে হাজারো প্রশ্ন এবং কৌতূহল। আর তাই অনেকেই আমরা হন্য হয়ে খুঁজি কীভাবে এই বিষয়ের অন্তত বেসিক ধারণাটি নেয়া যায়। ঠিক তাই জ্যোতির্বিজ্ঞানে আপনার যাত্রা আরো সহজ করে তুলতে আমরা আপনাদের জন্য নিয়ে এসেছি জ্যোতির্বিজ্ঞানের বেসিক কোর্স। এই কোর্সটিতে আমরা জ্যোতির্বিজ্ঞানের বেসিক বিষয়গুলো সহজভাবে ব্যাখ্যা করেছি।",
+      "requirements_en": [
+        "Interest in astronomy",
+        "Internet-enabled phone or laptop"
+      ],
+      "requirements_bn": [
+        "জ্যোতির্বিজ্ঞানে আগ্রহ",
+        "ইন্টারনেট সংযোগসহ মোবাইল বা ল্যাপটপ"
+      ],
+      "learning_objectives_en": [
+        "Understand astronomy fundamentals",
+        "Space and astronomical objects",
+        "Explanation of cosmic phenomena",
+        "Important astronomical facts"
+      ],
+      "learning_objectives_bn": [
+        "জ্যোতির্বিজ্ঞানের বেসিক ধারণা",
+        "মহাকাশ ও জ্যোতির্বৈজ্ঞানিক বস্তুসমূহ",
+        "বিভিন্ন মহাজাগতিক ঘটনাবলীর ব্যাখ্যা",
+        "জ্যোতির্বিজ্ঞানের গুরুত্বপূর্ণ তথ্য"
+      ],
+      "targeted_audience_en": [
+        "Anyone interested in astronomy basics",
+        "Learners from any age and background",
+        "Students without science background can join"
+      ],
+      "targeted_audience_bn": [
+        "যারা জ্যোতির্বিজ্ঞানের বেসিক শিখতে চায়",
+        "যেকোনো বয়সের শিক্ষার্থী",
+        "Science background না থাকলেও করা যাবে"
+      ],
+      "faqs": [
+        {
+          "question_en": "Can a complete beginner take this course?",
+          "answer_en": "Yes. This course is designed for complete beginners.",
+          "question_bn": "একদম বিগিনার কি এই কোর্স করতে পারবে?",
+          "answer_bn": "হ্যাঁ, এই কোর্স সম্পূর্ণ বিগিনারদের জন্য ডিজাইন করা।"
+        }
+      ],
+      "level": "beginner",
+      "language": "bn",
+      "grade": "Class 6-12",
+      "duration": "6 weeks",
+      "is_free": false,
+      "price": 1200,
+      "discount_price": 999,
+      "publish_status": "published",
+      "id": "basic-astronomy-crash-course-level-01",
+      "category_id": "astronomy",
+      "category_title_en": "Astronomy",
+      "category_title_bn": "জ্যোতির্বিজ্ঞান",
+      "is_popular": true,
+      "instructors": [
+        {
+          "id": "instructor-1",
+          "name": "Dr. Farhana Ahmed",
+          "bio": "Astrophysics mentor focused on making complex concepts simple.",
+          "specialization": "Stellar Evolution"
+        }
+      ],
+      "total_lessons": 10,
+      "curriculum": [
+        {
+          "title_en": "Foundations of Astronomy",
+          "title_bn": "জ্যোতির্বিজ্ঞানের ভিত্তি",
+          "lessons": [
+            {
+              "title_en": "Basic Physics",
+              "title_bn": "বেসিক ফিজিক্স",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/0uiqW6CyaeU",
+                    "duration": "10:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Basic Physics Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "basic-physics-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "basic-physics-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Basic Physics\"?",
+                        "question_bn": "এই লেসনে \"Basic Physics\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Basic Physics",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Basic Physics",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "basic-physics-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Basic Physics Notes",
+                    "title_bn": "বেসিক ফিজিক্স নোটস",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Introduction to Astronomy & Astrophysics",
+              "title_bn": "অ্যাস্ট্রোনমি ও অ্যাস্ট্রোফিজিক্স পরিচিতি",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/Cc0mOg2uyTc",
+                    "duration": "12:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Intro Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "introduction-to-astronomy-astrophysics-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "introduction-to-astronomy-astrophysics-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Introduction to Astronomy & Astrophysics\"?",
+                        "question_bn": "এই লেসনে \"Introduction to Astronomy & Astrophysics\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Introduction to Astronomy & Astrophysics",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Introduction to Astronomy & Astrophysics",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "introduction-to-astronomy-astrophysics-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Astronomy Intro Notes",
+                    "title_bn": "অ্যাস্ট্রোনমি ইন্ট্রো নোটস",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "basic-astronomy-crash-course-level-01-module-1",
+          "order_no": 1,
+          "total_lessons": 2
+        },
+        {
+          "title_en": "The Night Sky",
+          "title_bn": "রাতের আকাশ",
+          "lessons": [
+            {
+              "title_en": "Constellations",
+              "title_bn": "নক্ষত্রমণ্ডল",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/i3lJakBgQpI"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Constellations Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "constellations-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "constellations-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Constellations\"?",
+                        "question_bn": "এই লেসনে \"Constellations\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Constellations",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Constellations",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "constellations-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Constellations Smart Note",
+                    "title_bn": "নক্ষত্রমণ্ডল স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-2-1",
+              "order_no": 1,
+              "is_preview": false
+            },
+            {
+              "title_en": "Planets",
+              "title_bn": "গ্রহসমূহ",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/wmxvggYnLcU"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Planets Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "planets-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "planets-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Planets\"?",
+                        "question_bn": "এই লেসনে \"Planets\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Planets",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Planets",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "planets-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Planets Notes",
+                    "title_bn": "গ্রহ নোটস",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-2-2",
+              "order_no": 2,
+              "is_preview": false
+            },
+            {
+              "title_en": "Stars",
+              "title_bn": "নক্ষত্র",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/-s4ZWBnDW-0"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Stars Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "stars-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "stars-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Stars\"?",
+                        "question_bn": "এই লেসনে \"Stars\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Stars",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Stars",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "stars-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Stars Notes",
+                    "title_bn": "নক্ষত্র নোটস",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-2-3",
+              "order_no": 3,
+              "is_preview": false
+            }
+          ],
+          "id": "basic-astronomy-crash-course-level-01-module-2",
+          "order_no": 2,
+          "total_lessons": 3
+        },
+        {
+          "title_en": "Deep Space Objects",
+          "title_bn": "গভীর মহাকাশের বস্তু",
+          "lessons": [
+            {
+              "title_en": "Galaxies",
+              "title_bn": "গ্যালাক্সি",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/fp41OMiJlYs"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Galaxies Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "galaxies-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "galaxies-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Galaxies\"?",
+                        "question_bn": "এই লেসনে \"Galaxies\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Galaxies",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Galaxies",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "galaxies-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Galaxies Smart Note",
+                    "title_bn": "গ্যালাক্সি স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-3-1",
+              "order_no": 1,
+              "is_preview": false
+            }
+          ],
+          "id": "basic-astronomy-crash-course-level-01-module-3",
+          "order_no": 3,
+          "total_lessons": 1
+        },
+        {
+          "title_en": "Small Solar System Bodies",
+          "title_bn": "সৌরজগতের ক্ষুদ্র বস্তু",
+          "lessons": [
+            {
+              "title_en": "Asteroid",
+              "title_bn": "গ্রহাণু",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/vUu2l7dL9Ic"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Asteroid Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "asteroid-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "asteroid-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Asteroid\"?",
+                        "question_bn": "এই লেসনে \"Asteroid\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Asteroid",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Asteroid",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "asteroid-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Asteroid Smart Note",
+                    "title_bn": "গ্রহাণু স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-4-1",
+              "order_no": 1,
+              "is_preview": false
+            },
+            {
+              "title_en": "Comet",
+              "title_bn": "ধূমকেতু",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/F2y3TPIap0U"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Comet Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "comet-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "comet-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Comet\"?",
+                        "question_bn": "এই লেসনে \"Comet\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Comet",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Comet",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "comet-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Comet Smart Note",
+                    "title_bn": "ধূমকেতু স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-4-2",
+              "order_no": 2,
+              "is_preview": false
+            },
+            {
+              "title_en": "Meteorite",
+              "title_bn": "উল্কাপিণ্ড",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/m_mKuOkRXfs"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Meteorite Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "meteorite-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "meteorite-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Meteorite\"?",
+                        "question_bn": "এই লেসনে \"Meteorite\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Meteorite",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Meteorite",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "meteorite-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Meteorite Smart Note",
+                    "title_bn": "উল্কাপিণ্ড স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-4-3",
+              "order_no": 3,
+              "is_preview": false
+            }
+          ],
+          "id": "basic-astronomy-crash-course-level-01-module-4",
+          "order_no": 4,
+          "total_lessons": 3
+        },
+        {
+          "title_en": "Astronomical Measurements",
+          "title_bn": "জ্যোতির্বৈজ্ঞানিক পরিমাপ",
+          "lessons": [
+            {
+              "title_en": "Astronomical Numbers",
+              "title_bn": "জ্যোতির্বৈজ্ঞানিক সংখ্যা",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/8Q0PcvOR1SA"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Astronomical Numbers Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "astronomical-numbers-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "astronomical-numbers-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Astronomical Numbers\"?",
+                        "question_bn": "এই লেসনে \"Astronomical Numbers\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Astronomical Numbers",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Astronomical Numbers",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "astronomical-numbers-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Astronomical Numbers Smart Note",
+                    "title_bn": "জ্যোতির্বৈজ্ঞানিক সংখ্যা স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "basic-astronomy-crash-course-level-01-lesson-5-1",
+              "order_no": 1,
+              "is_preview": false
+            }
+          ],
+          "id": "basic-astronomy-crash-course-level-01-module-5",
+          "order_no": 5,
+          "total_lessons": 1
+        }
+      ]
+    },
+    {
+      "title_en": "Galaxy Evolution Crash Course",
+      "title_bn": "গ্যালাক্সি ইভোলিউশন ক্র্যাশ কোর্স",
+      "subtitle_en": "Learn how galaxies form, evolve, cluster, and eventually quench across cosmic time.",
+      "subtitle_bn": "গ্যালাক্সি কীভাবে গঠিত হয়, বিবর্তিত হয়, ক্লাস্টার গঠন করে এবং কোয়েঞ্চিংয়ের মধ্য দিয়ে যায় তা সহজভাবে শিখুন।",
+      "slug": "galaxy-evolution-crash-course",
+      "category_slug": "astrophysics",
+      "intro_video_url": "https://youtu.be/S2jjs9yq5hs",
+      "description_en": "Galaxy Evolution Crash Course is designed for astronomy enthusiasts who want a clear path from the basics of galaxies to advanced research ideas. Each class includes a quiz and a smart note so learners can revise the concepts after every lesson.",
+      "description_bn": "আমরা যারা জ্যোতির্বিজ্ঞান নিয়ে খুব বেশি আগ্রহী তাঁদের কাছে গ্যালাক্সি একটি চমৎকার বিষয়। আমাদের দেশে জ্যোতির্বিজ্ঞান চর্চার সুযোগ সীমিত হওয়ায় এই উচ্চতর বিষয়গুলো শেখার সুযোগও খুব কম। সেই ধারাবাহিকতায় BARC নিয়ে এসেছে “Galaxy Evolution Crash Course”। প্রত্যেক ক্লাসের পর রয়েছে কুইজ এবং প্রতিটি ক্লাসের সঙ্গে রয়েছে লেকচার শিট, যাতে শেখা বিষয়গুলো বারবার ঝালাই করা যায়।",
+      "requirements_en": [
+        "Basic astronomy interest",
+        "Comfort following English lecture videos"
+      ],
+      "requirements_bn": [
+        "জ্যোতির্বিজ্ঞানের প্রতি আগ্রহ",
+        "ইংরেজি লেকচার অনুসরণ করার সক্ষমতা"
+      ],
+      "learning_objectives_en": [
+        "Build a roadmap for future galaxy studies",
+        "Explain how galaxies evolve over cosmic time",
+        "Understand core research ideas in galaxy evolution",
+        "Move from basic to advanced galaxy concepts"
+      ],
+      "learning_objectives_bn": [
+        "ভবিষ্যতে গ্যালাক্সি নিয়ে পড়াশোনার একটি পরিষ্কার গাইডলাইন পাওয়া",
+        "গ্যালাক্সিগুলো কীভাবে বিবর্তিত হয় তা ব্যাখ্যা করতে পারা",
+        "গ্যালাক্সি গবেষণার মৌলিক ধারণা তৈরি করা",
+        "বেসিক থেকে অ্যাডভান্সড পর্যন্ত গ্যালাক্সির ধারণা গড়ে তোলা"
+      ],
+      "targeted_audience_en": [
+        "Learners who want advanced galaxy study",
+        "University students preparing for astrophysics research",
+        "Aspiring researchers interested in galaxy evolution"
+      ],
+      "targeted_audience_bn": [
+        "যারা গ্যালাক্সি বিষয়ে অ্যাডভান্সড পড়াশোনা করতে চায়",
+        "বিশ্ববিদ্যালয় পর্যায়ের শিক্ষার্থী",
+        "যারা ভবিষ্যতে গ্যালাক্সি নিয়ে গবেষণা করতে চায়"
+      ],
+      "faqs": [
+        {
+          "question_en": "Does every class include revision support?",
+          "answer_en": "Yes. Every class includes a quiz and a smart note for quick revision.",
+          "question_bn": "প্রতিটি ক্লাসের সাথে কি রিভিশন সাপোর্ট আছে?",
+          "answer_bn": "হ্যাঁ। প্রতিটি ক্লাসের সাথে কুইজ ও স্মার্ট নোট রয়েছে।"
+        }
+      ],
+      "level": "intermediate",
+      "language": "en",
+      "grade": "University & Early Researchers",
+      "duration": "10h 52m",
+      "is_free": false,
+      "price": 2600,
+      "discount_price": 2199,
+      "publish_status": "published",
+      "id": "galaxy-evolution-crash-course",
+      "category_id": "astrophysics",
+      "category_title_en": "Astrophysics",
+      "category_title_bn": "অ্যাস্ট্রোফিজিক্স",
+      "is_popular": true,
+      "instructors": [
+        {
+          "id": "instructor-3",
+          "name": "Syeda Tasnuva Jahan",
+          "bio": "Theoretical physicist and galaxy evolution researcher guiding advanced learners through modern galaxy science.",
+          "specialization": "Galaxy Evolution"
+        }
+      ],
+      "total_lessons": 11,
+      "curriculum": [
+        {
+          "title_en": "Galaxy Foundations",
+          "title_bn": "গ্যালাক্সির ভিত্তি",
+          "lessons": [
+            {
+              "title_en": "Introduction to the Galaxy Evolution | Part - 01",
+              "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০১",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/S2jjs9yq5hs",
+                    "duration": "58:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Introduction to the Galaxy Evolution | Part - 01 Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-01-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-01-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Introduction to the Galaxy Evolution | Part - 01\"?",
+                        "question_bn": "এই লেসনে \"Introduction to the Galaxy Evolution | Part - 01\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Introduction to the Galaxy Evolution | Part - 01",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Introduction to the Galaxy Evolution | Part - 01",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-01-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Introduction to the Galaxy Evolution | Part - 01 Smart Note",
+                    "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০১ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Introduction to the Galaxy Evolution | Part - 02",
+              "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০২",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/D9Qw5GRwB9w",
+                    "duration": "58:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Introduction to the Galaxy Evolution | Part - 02 Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-02-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-02-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Introduction to the Galaxy Evolution | Part - 02\"?",
+                        "question_bn": "এই লেসনে \"Introduction to the Galaxy Evolution | Part - 02\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Introduction to the Galaxy Evolution | Part - 02",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Introduction to the Galaxy Evolution | Part - 02",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-02-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Introduction to the Galaxy Evolution | Part - 02 Smart Note",
+                    "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০২ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            },
+            {
+              "title_en": "Introduction to the Galaxy Evolution | Part - 03 & 04",
+              "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০৩ ও ০৪",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/JtYV-crCkxM",
+                    "duration": "64:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Introduction to the Galaxy Evolution | Part - 03 & 04 Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-03-04-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-03-04-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Introduction to the Galaxy Evolution | Part - 03 & 04\"?",
+                        "question_bn": "এই লেসনে \"Introduction to the Galaxy Evolution | Part - 03 & 04\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Introduction to the Galaxy Evolution | Part - 03 & 04",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Introduction to the Galaxy Evolution | Part - 03 & 04",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "introduction-to-the-galaxy-evolution-part-03-04-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Introduction to the Galaxy Evolution | Part - 03 & 04 Smart Note",
+                    "title_bn": "গ্যালাক্সি ইভোলিউশন পরিচিতি | পর্ব - ০৩ ও ০৪ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-1-3",
+              "order_no": 3,
+              "is_preview": false
+            }
+          ],
+          "id": "galaxy-evolution-crash-course-module-1",
+          "order_no": 1,
+          "total_lessons": 3
+        },
+        {
+          "title_en": "Galaxy Systems",
+          "title_bn": "গ্যালাক্সি সিস্টেম",
+          "lessons": [
+            {
+              "title_en": "Galaxies",
+              "title_bn": "গ্যালাক্সিসমূহ",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/7G8d3Ow9BJY",
+                    "duration": "52:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Galaxies Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "galaxies-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "galaxies-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Galaxies\"?",
+                        "question_bn": "এই লেসনে \"Galaxies\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Galaxies",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Galaxies",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "galaxies-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Galaxies Smart Note",
+                    "title_bn": "গ্যালাক্সিসমূহ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-2-1",
+              "order_no": 1,
+              "is_preview": false
+            },
+            {
+              "title_en": "Milky Way Galaxy",
+              "title_bn": "মিল্কিওয়ে গ্যালাক্সি",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/P6wPCFRQeh8",
+                    "duration": "58:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Milky Way Galaxy Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "milky-way-galaxy-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "milky-way-galaxy-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Milky Way Galaxy\"?",
+                        "question_bn": "এই লেসনে \"Milky Way Galaxy\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Milky Way Galaxy",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Milky Way Galaxy",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "milky-way-galaxy-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Milky Way Galaxy Smart Note",
+                    "title_bn": "মিল্কিওয়ে গ্যালাক্সি স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-2-2",
+              "order_no": 2,
+              "is_preview": false
+            },
+            {
+              "title_en": "Dwarf Galaxies, Starbursts and AGN",
+              "title_bn": "ডোয়ার্ফ গ্যালাক্সি, স্টারবার্স্ট ও AGN",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/aerwcvzFEzU",
+                    "duration": "59:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Dwarf Galaxies, Starbursts and AGN Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "dwarf-galaxies-starbursts-and-agn-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "dwarf-galaxies-starbursts-and-agn-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Dwarf Galaxies, Starbursts and AGN\"?",
+                        "question_bn": "এই লেসনে \"Dwarf Galaxies, Starbursts and AGN\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Dwarf Galaxies, Starbursts and AGN",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Dwarf Galaxies, Starbursts and AGN",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "dwarf-galaxies-starbursts-and-agn-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Dwarf Galaxies, Starbursts and AGN Smart Note",
+                    "title_bn": "ডোয়ার্ফ গ্যালাক্সি, স্টারবার্স্ট ও AGN স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-2-3",
+              "order_no": 3,
+              "is_preview": false
+            }
+          ],
+          "id": "galaxy-evolution-crash-course-module-2",
+          "order_no": 2,
+          "total_lessons": 3
+        },
+        {
+          "title_en": "Galaxy Environments",
+          "title_bn": "গ্যালাক্সির পরিবেশ",
+          "lessons": [
+            {
+              "title_en": "Clusters and Groups | Part - 01",
+              "title_bn": "ক্লাস্টার ও গ্রুপ | পর্ব - ০১",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/5N5Th-3ShPY",
+                    "duration": "53:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Clusters and Groups | Part - 01 Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "clusters-and-groups-part-01-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "clusters-and-groups-part-01-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Clusters and Groups | Part - 01\"?",
+                        "question_bn": "এই লেসনে \"Clusters and Groups | Part - 01\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Clusters and Groups | Part - 01",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Clusters and Groups | Part - 01",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "clusters-and-groups-part-01-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Clusters and Groups | Part - 01 Smart Note",
+                    "title_bn": "ক্লাস্টার ও গ্রুপ | পর্ব - ০১ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-3-1",
+              "order_no": 1,
+              "is_preview": false
+            },
+            {
+              "title_en": "Clusters and Groups | Part - 02",
+              "title_bn": "ক্লাস্টার ও গ্রুপ | পর্ব - ০২",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/GtzqWxcz8ww",
+                    "duration": "56:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Clusters and Groups | Part - 02 Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "clusters-and-groups-part-02-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "clusters-and-groups-part-02-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Clusters and Groups | Part - 02\"?",
+                        "question_bn": "এই লেসনে \"Clusters and Groups | Part - 02\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Clusters and Groups | Part - 02",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Clusters and Groups | Part - 02",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "clusters-and-groups-part-02-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Clusters and Groups | Part - 02 Smart Note",
+                    "title_bn": "ক্লাস্টার ও গ্রুপ | পর্ব - ০২ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-3-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "galaxy-evolution-crash-course-module-3",
+          "order_no": 3,
+          "total_lessons": 2
+        },
+        {
+          "title_en": "Evolution Pathways",
+          "title_bn": "বিবর্তনের ধাপসমূহ",
+          "lessons": [
+            {
+              "title_en": "Galaxy Evolution",
+              "title_bn": "গ্যালাক্সি ইভোলিউশন",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/2veoXy4n2jc",
+                    "duration": "57:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Galaxy Evolution Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "galaxy-evolution-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "galaxy-evolution-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Galaxy Evolution\"?",
+                        "question_bn": "এই লেসনে \"Galaxy Evolution\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Galaxy Evolution",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Galaxy Evolution",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "galaxy-evolution-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Galaxy Evolution Smart Note",
+                    "title_bn": "গ্যালাক্সি ইভোলিউশন স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-4-1",
+              "order_no": 1,
+              "is_preview": false
+            },
+            {
+              "title_en": "Galaxy Quenching",
+              "title_bn": "গ্যালাক্সি কোয়েঞ্চিং",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/C6Q_vDWmwpY",
+                    "duration": "56:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Galaxy Quenching Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "galaxy-quenching-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "galaxy-quenching-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Galaxy Quenching\"?",
+                        "question_bn": "এই লেসনে \"Galaxy Quenching\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Galaxy Quenching",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Galaxy Quenching",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "galaxy-quenching-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Galaxy Quenching Smart Note",
+                    "title_bn": "গ্যালাক্সি কোয়েঞ্চিং স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-4-2",
+              "order_no": 2,
+              "is_preview": false
+            },
+            {
+              "title_en": "Classification of Galaxies",
+              "title_bn": "গ্যালাক্সির শ্রেণিবিন্যাস",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/2oDC-8XOlD8",
+                    "duration": "61:00"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Classification of Galaxies Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "classification-of-galaxies-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "classification-of-galaxies-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Classification of Galaxies\"?",
+                        "question_bn": "এই লেসনে \"Classification of Galaxies\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Classification of Galaxies",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Classification of Galaxies",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "classification-of-galaxies-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Classification of Galaxies Smart Note",
+                    "title_bn": "গ্যালাক্সির শ্রেণিবিন্যাস স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "galaxy-evolution-crash-course-lesson-4-3",
+              "order_no": 3,
+              "is_preview": false
+            }
+          ],
+          "id": "galaxy-evolution-crash-course-module-4",
+          "order_no": 4,
+          "total_lessons": 3
+        }
+      ]
+    },
+    {
+      "title_en": "Astrophysics Essentials",
+      "title_bn": "অ্যাস্ট্রোফিজিক্স এসেনশিয়ালস",
+      "subtitle_en": "Physics tools to interpret stars and galaxies.",
+      "subtitle_bn": "নক্ষত্র ও গ্যালাক্সি বোঝার পদার্থবৈজ্ঞানিক ভিত্তি।",
+      "slug": "astrophysics-essentials",
+      "category_slug": "astrophysics",
+      "intro_video_url": "https://youtu.be/Cc0mOg2uyTc",
+      "description_en": "Learn the language of astrophysics through practical examples including radiation, stellar structure, and galaxy dynamics.",
+      "description_bn": "বিকিরণ, নক্ষত্রের গঠন এবং গ্যালাক্সির গতিশীলতা উদাহরণের মাধ্যমে অ্যাস্ট্রোফিজিক্সের মূল বিষয় শিখুন।",
+      "requirements_en": [
+        "Basic algebra",
+        "Curiosity about physics"
+      ],
+      "requirements_bn": [
+        "প্রাথমিক বীজগণিত",
+        "পদার্থবিজ্ঞানের প্রতি আগ্রহ"
+      ],
+      "learning_objectives_en": [
+        "Interpret astrophysical quantities",
+        "Connect observation with physical models"
+      ],
+      "learning_objectives_bn": [
+        "অ্যাস্ট্রোফিজিক্সের পরিমাপ ব্যাখ্যা করতে পারা",
+        "পর্যবেক্ষণকে মডেলের সাথে যুক্ত করতে পারা"
+      ],
+      "targeted_audience_en": [
+        "Senior school and university beginners"
+      ],
+      "targeted_audience_bn": [
+        "উচ্চমাধ্যমিক ও বিশ্ববিদ্যালয় পর্যায়ের শিক্ষার্থী"
+      ],
+      "faqs": [],
+      "level": "intermediate",
+      "language": "en",
+      "grade": "Class 11-12",
+      "duration": "8 weeks",
+      "is_free": false,
+      "price": 1800,
+      "discount_price": 1499,
+      "publish_status": "published",
+      "id": "astrophysics-essentials",
+      "category_id": "astrophysics",
+      "category_title_en": "Astrophysics",
+      "category_title_bn": "অ্যাস্ট্রোফিজিক্স",
+      "is_popular": true,
+      "instructors": [
+        {
+          "id": "instructor-1",
+          "name": "Dr. Farhana Ahmed",
+          "bio": "Astrophysics mentor focused on making complex concepts simple.",
+          "specialization": "Stellar Evolution"
+        }
+      ],
+      "total_lessons": 2,
+      "curriculum": [
+        {
+          "title_en": "Astrophysics Core",
+          "title_bn": "অ্যাস্ট্রোফিজিক্সের মূল ধারণা",
+          "lessons": [
+            {
+              "title_en": "Radiation and Spectra",
+              "title_bn": "বিকিরণ ও স্পেকট্রা",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/Cc0mOg2uyTc"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Radiation and Spectra Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "radiation-and-spectra-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "radiation-and-spectra-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Radiation and Spectra\"?",
+                        "question_bn": "এই লেসনে \"Radiation and Spectra\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Radiation and Spectra",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Radiation and Spectra",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "radiation-and-spectra-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Radiation and Spectra Smart Note",
+                    "title_bn": "বিকিরণ ও স্পেকট্রা স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "astrophysics-essentials-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Stars and Evolution",
+              "title_bn": "নক্ষত্র ও বিবর্তন",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/-s4ZWBnDW-0"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Stars and Evolution Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "stars-and-evolution-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "stars-and-evolution-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Stars and Evolution\"?",
+                        "question_bn": "এই লেসনে \"Stars and Evolution\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Stars and Evolution",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Stars and Evolution",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "stars-and-evolution-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Stars and Evolution Smart Note",
+                    "title_bn": "নক্ষত্র ও বিবর্তন স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "astrophysics-essentials-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "astrophysics-essentials-module-1",
+          "order_no": 1,
+          "total_lessons": 2
+        }
+      ]
+    },
+    {
+      "title_en": "Olympiad Prep: Astronomy Problem Solving",
+      "title_bn": "অলিম্পিয়াড প্রস্তুতি: অ্যাস্ট্রোনমি সমস্যা সমাধান",
+      "subtitle_en": "Targeted training for olympiad-style astronomy questions.",
+      "subtitle_bn": "অলিম্পিয়াড ধাঁচের অ্যাস্ট্রোনমি সমস্যার লক্ষ্যভিত্তিক প্রস্তুতি।",
+      "slug": "olympiad-prep-astronomy-problem-solving",
+      "category_slug": "olympiad-prep",
+      "intro_video_url": "https://youtu.be/8Q0PcvOR1SA",
+      "description_en": "Build analytical speed and confidence with curated olympiad problems and guided solutions.",
+      "description_bn": "নির্বাচিত সমস্যা ও ধাপে ধাপে সমাধানের মাধ্যমে অলিম্পিয়াড প্রস্তুতি সম্পন্ন করুন।",
+      "requirements_en": [
+        "School-level physics and math"
+      ],
+      "requirements_bn": [
+        "স্কুল-স্তরের পদার্থবিজ্ঞান ও গণিত"
+      ],
+      "learning_objectives_en": [
+        "Solve olympiad-level astronomy numericals",
+        "Improve timed problem-solving strategy"
+      ],
+      "learning_objectives_bn": [
+        "অলিম্পিয়াড-লেভেলের সংখ্যাত্মক সমস্যা সমাধান করা",
+        "সময়ভিত্তিক সমস্যা সমাধানের দক্ষতা বাড়ানো"
+      ],
+      "targeted_audience_en": [
+        "Olympiad aspirants"
+      ],
+      "targeted_audience_bn": [
+        "অলিম্পিয়াড প্রস্তুতিপ্রার্থী শিক্ষার্থী"
+      ],
+      "faqs": [],
+      "level": "advanced",
+      "language": "en",
+      "grade": "Class 8-12",
+      "duration": "10 weeks",
+      "is_free": false,
+      "price": 2200,
+      "discount_price": 1899,
+      "publish_status": "published",
+      "id": "olympiad-prep-astronomy-problem-solving",
+      "category_id": "olympiad-prep",
+      "category_title_en": "Olympiad Prep",
+      "category_title_bn": "অলিম্পিয়াড প্রস্তুতি",
+      "is_popular": false,
+      "instructors": [
+        {
+          "id": "instructor-2",
+          "name": "Tanvir Hasan",
+          "bio": "Olympiad trainer with practical astronomy teaching experience.",
+          "specialization": "Observational Astronomy"
+        }
+      ],
+      "total_lessons": 2,
+      "curriculum": [
+        {
+          "title_en": "Problem Solving Drills",
+          "title_bn": "সমস্যা সমাধান অনুশীলন",
+          "lessons": [
+            {
+              "title_en": "Astronomical Numbers Drill",
+              "title_bn": "জ্যোতির্বৈজ্ঞানিক সংখ্যা অনুশীলন",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/8Q0PcvOR1SA"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Astronomical Numbers Drill Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "astronomical-numbers-drill-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "astronomical-numbers-drill-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Astronomical Numbers Drill\"?",
+                        "question_bn": "এই লেসনে \"Astronomical Numbers Drill\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Astronomical Numbers Drill",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Astronomical Numbers Drill",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "astronomical-numbers-drill-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Astronomical Numbers Drill Smart Note",
+                    "title_bn": "জ্যোতির্বৈজ্ঞানিক সংখ্যা অনুশীলন স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "olympiad-prep-astronomy-problem-solving-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Planetary Motion Challenge",
+              "title_bn": "গ্রহগতির সমস্যা",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/wmxvggYnLcU"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Planetary Motion Challenge Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "planetary-motion-challenge-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "planetary-motion-challenge-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Planetary Motion Challenge\"?",
+                        "question_bn": "এই লেসনে \"Planetary Motion Challenge\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Planetary Motion Challenge",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Planetary Motion Challenge",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "planetary-motion-challenge-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Planetary Motion Challenge Smart Note",
+                    "title_bn": "গ্রহগতির সমস্যা স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "olympiad-prep-astronomy-problem-solving-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "olympiad-prep-astronomy-problem-solving-module-1",
+          "order_no": 1,
+          "total_lessons": 2
+        }
+      ]
+    },
+    {
+      "title_en": "Night Sky Observation Workshop",
+      "title_bn": "রাতের আকাশ পর্যবেক্ষণ কর্মশালা",
+      "subtitle_en": "Hands-on guide to planning and recording sky observations.",
+      "subtitle_bn": "আকাশ পর্যবেক্ষণ পরিকল্পনা ও রেকর্ড করার হাতে-কলমে নির্দেশনা।",
+      "slug": "night-sky-observation-workshop",
+      "category_slug": "observation",
+      "intro_video_url": "https://youtu.be/i3lJakBgQpI",
+      "description_en": "Learn practical stargazing techniques, constellation tracking, and observation journaling workflows.",
+      "description_bn": "নক্ষত্র পর্যবেক্ষণ কৌশল, নক্ষত্রমণ্ডল শনাক্তকরণ এবং পর্যবেক্ষণ জার্নালিং শিখুন।",
+      "requirements_en": [
+        "Clear sky access",
+        "Basic smartphone camera"
+      ],
+      "requirements_bn": [
+        "পরিষ্কার আকাশে পর্যবেক্ষণের সুযোগ",
+        "প্রাথমিক স্মার্টফোন ক্যামেরা"
+      ],
+      "learning_objectives_en": [
+        "Identify key constellations",
+        "Create useful observation logs"
+      ],
+      "learning_objectives_bn": [
+        "গুরুত্বপূর্ণ নক্ষত্রমণ্ডল শনাক্ত করা",
+        "কার্যকর পর্যবেক্ষণ লগ তৈরি করা"
+      ],
+      "targeted_audience_en": [
+        "Beginner observers",
+        "Amateur skywatchers"
+      ],
+      "targeted_audience_bn": [
+        "বিগিনার পর্যবেক্ষক",
+        "শখের আকাশ পর্যবেক্ষক"
+      ],
+      "faqs": [],
+      "level": "beginner",
+      "language": "bn",
+      "grade": "All",
+      "duration": "4 weeks",
+      "is_free": true,
+      "price": 0,
+      "discount_price": 0,
+      "publish_status": "published",
+      "id": "night-sky-observation-workshop",
+      "category_id": "observation",
+      "category_title_en": "Observation",
+      "category_title_bn": "পর্যবেক্ষণ",
+      "is_popular": false,
+      "instructors": [
+        {
+          "id": "instructor-2",
+          "name": "Tanvir Hasan",
+          "bio": "Olympiad trainer with practical astronomy teaching experience.",
+          "specialization": "Observational Astronomy"
+        }
+      ],
+      "total_lessons": 2,
+      "curriculum": [
+        {
+          "title_en": "Observation Practice",
+          "title_bn": "পর্যবেক্ষণ অনুশীলন",
+          "lessons": [
+            {
+              "title_en": "Constellations in Practice",
+              "title_bn": "নক্ষত্রমণ্ডল চিহ্নিতকরণ",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/i3lJakBgQpI"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Constellations in Practice Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "constellations-in-practice-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "constellations-in-practice-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Constellations in Practice\"?",
+                        "question_bn": "এই লেসনে \"Constellations in Practice\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Constellations in Practice",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Constellations in Practice",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "constellations-in-practice-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Constellations in Practice Smart Note",
+                    "title_bn": "নক্ষত্রমণ্ডল চিহ্নিতকরণ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "night-sky-observation-workshop-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Tracking Meteorite Events",
+              "title_bn": "উল্কাপিণ্ড ঘটনা পর্যবেক্ষণ",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/m_mKuOkRXfs"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Tracking Meteorite Events Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "tracking-meteorite-events-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "tracking-meteorite-events-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Tracking Meteorite Events\"?",
+                        "question_bn": "এই লেসনে \"Tracking Meteorite Events\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Tracking Meteorite Events",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Tracking Meteorite Events",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "tracking-meteorite-events-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Tracking Meteorite Events Smart Note",
+                    "title_bn": "উল্কাপিণ্ড ঘটনা পর্যবেক্ষণ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "night-sky-observation-workshop-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "night-sky-observation-workshop-module-1",
+          "order_no": 1,
+          "total_lessons": 2
+        }
+      ]
+    },
+    {
+      "title_en": "Cosmology Foundations",
+      "title_bn": "কসমোলজির ভিত্তি",
+      "subtitle_en": "Understand the origin, structure, and fate of the universe.",
+      "subtitle_bn": "মহাবিশ্বের উৎপত্তি, গঠন ও পরিণতি নিয়ে ভিত্তিমূলক আলোচনা।",
+      "slug": "cosmology-foundations",
+      "category_slug": "cosmology",
+      "intro_video_url": "https://youtu.be/fp41OMiJlYs",
+      "description_en": "Explore the big picture of the cosmos, including expansion, large-scale structures, and open cosmological questions.",
+      "description_bn": "মহাবিশ্বের সম্প্রসারণ, বৃহৎ-স্কেলের গঠন এবং কসমোলজির উন্মুক্ত প্রশ্নগুলো বুঝুন।",
+      "requirements_en": [
+        "Basic astronomy awareness"
+      ],
+      "requirements_bn": [
+        "জ্যোতির্বিজ্ঞানের প্রাথমিক ধারণা"
+      ],
+      "learning_objectives_en": [
+        "Explain major cosmology models",
+        "Understand observational evidence behind cosmology"
+      ],
+      "learning_objectives_bn": [
+        "প্রধান কসমোলজি মডেল ব্যাখ্যা করা",
+        "কসমোলজির পর্যবেক্ষণভিত্তিক প্রমাণ বোঝা"
+      ],
+      "targeted_audience_en": [
+        "Curious learners and early researchers"
+      ],
+      "targeted_audience_bn": [
+        "কৌতূহলী শিক্ষার্থী ও প্রারম্ভিক গবেষক"
+      ],
+      "faqs": [],
+      "level": "intermediate",
+      "language": "en",
+      "grade": "University",
+      "duration": "7 weeks",
+      "is_free": false,
+      "price": 2000,
+      "discount_price": 1699,
+      "publish_status": "published",
+      "id": "cosmology-foundations",
+      "category_id": "cosmology",
+      "category_title_en": "Cosmology",
+      "category_title_bn": "কসমোলজি",
+      "is_popular": false,
+      "instructors": [
+        {
+          "id": "instructor-1",
+          "name": "Dr. Farhana Ahmed",
+          "bio": "Astrophysics mentor focused on making complex concepts simple.",
+          "specialization": "Stellar Evolution"
+        }
+      ],
+      "total_lessons": 2,
+      "curriculum": [
+        {
+          "title_en": "Cosmic Structures",
+          "title_bn": "মহাজাগতিক গঠন",
+          "lessons": [
+            {
+              "title_en": "Galaxies and Clusters",
+              "title_bn": "গ্যালাক্সি ও ক্লাস্টার",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/fp41OMiJlYs"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Galaxies and Clusters Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "galaxies-and-clusters-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "galaxies-and-clusters-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Galaxies and Clusters\"?",
+                        "question_bn": "এই লেসনে \"Galaxies and Clusters\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Galaxies and Clusters",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Galaxies and Clusters",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "galaxies-and-clusters-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Galaxies and Clusters Smart Note",
+                    "title_bn": "গ্যালাক্সি ও ক্লাস্টার স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "cosmology-foundations-lesson-1-1",
+              "order_no": 1,
+              "is_preview": true
+            },
+            {
+              "title_en": "Comets, Asteroids and Cosmic Debris",
+              "title_bn": "ধূমকেতু, গ্রহাণু ও মহাজাগতিক ধ্বংসাবশেষ",
+              "contents": [
+                {
+                  "type": "video",
+                  "video_data": {
+                    "url": "https://youtu.be/F2y3TPIap0U"
+                  }
+                },
+                {
+                  "type": "quiz",
+                  "quiz_data": {
+                    "title": "Comets, Asteroids and Cosmic Debris Quiz",
+                    "time_limit": 10,
+                    "pass_mark": 60,
+                    "questions": [
+                      {
+                        "id": "comets-asteroids-and-cosmic-debris-q1",
+                        "question_en": "What is the primary source of energy for stars?",
+                        "question_bn": "নক্ষত্রের প্রধান শক্তির উৎস কী?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Nuclear Fission",
+                          "Nuclear Fusion",
+                          "Chemical Burning",
+                          "Gravitational Collapse"
+                        ],
+                        "correct_answer": "Nuclear Fusion",
+                        "explanation_en": "Stars generate energy through nuclear fusion of hydrogen into helium.",
+                        "explanation_bn": "নক্ষত্র নিউক্লিয়ার ফিউশনের মাধ্যমে শক্তি উৎপন্ন করে।"
+                      },
+                      {
+                        "id": "comets-asteroids-and-cosmic-debris-q2",
+                        "question_en": "Which topic is directly covered in the lesson \"Comets, Asteroids and Cosmic Debris\"?",
+                        "question_bn": "এই লেসনে \"Comets, Asteroids and Cosmic Debris\" সম্পর্কিত কোন বিষয়টি আলোচনা করা হয়েছে?",
+                        "question_type": "MCQ",
+                        "options": [
+                          "Comets, Asteroids and Cosmic Debris",
+                          "Cell Division",
+                          "Plate Tectonics",
+                          "Ocean Currents"
+                        ],
+                        "correct_answer": "Comets, Asteroids and Cosmic Debris",
+                        "explanation_en": "The lesson title itself signals the main concept being explained.",
+                        "explanation_bn": "লেসনের শিরোনাম থেকেই বোঝা যায় মূল আলোচ্য বিষয়টি কী।"
+                      },
+                      {
+                        "id": "comets-asteroids-and-cosmic-debris-q3",
+                        "question_en": "True or False: The Sun is a star.",
+                        "question_bn": "সত্য বা মিথ্যা: সূর্য একটি নক্ষত্র।",
+                        "question_type": "TRUE_FALSE",
+                        "options": [
+                          "True",
+                          "False"
+                        ],
+                        "correct_answer": "True",
+                        "explanation_en": "The Sun is a G-type main-sequence star.",
+                        "explanation_bn": "সূর্য একটি প্রধান-পর্যায়ের নক্ষত্র।"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "pdf",
+                  "pdf_data": {
+                    "title_en": "Comets, Asteroids and Cosmic Debris Smart Note",
+                    "title_bn": "ধূমকেতু, গ্রহাণু ও মহাজাগতিক ধ্বংসাবশেষ স্মার্ট নোট",
+                    "file_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+                    "downloadable": true
+                  }
+                }
+              ],
+              "id": "cosmology-foundations-lesson-1-2",
+              "order_no": 2,
+              "is_preview": false
+            }
+          ],
+          "id": "cosmology-foundations-module-1",
+          "order_no": 1,
+          "total_lessons": 2
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "title_en": "Astronomy",
+      "title_bn": "জ্যোতির্বিজ্ঞান",
+      "description_en": "Core astronomy concepts for beginners and enthusiasts.",
+      "description_bn": "শিক্ষার্থী ও আগ্রহীদের জন্য জ্যোতির্বিজ্ঞানের মূল ধারণা।",
+      "slug": "astronomy",
+      "thumbnail": "",
+      "publish_status": "published",
+      "id": "astronomy"
+    },
+    {
+      "title_en": "Astrophysics",
+      "title_bn": "অ্যাস্ট্রোফিজিক্স",
+      "description_en": "Physics-driven understanding of celestial objects and systems.",
+      "description_bn": "মহাজাগতিক বস্তু ও সিস্টেমের পদার্থবিজ্ঞানভিত্তিক বিশ্লেষণ।",
+      "slug": "astrophysics",
+      "thumbnail": "",
+      "publish_status": "published",
+      "id": "astrophysics"
+    },
+    {
+      "title_en": "Olympiad Prep",
+      "title_bn": "অলিম্পিয়াড প্রস্তুতি",
+      "description_en": "Structured preparation for astronomy olympiad problem solving.",
+      "description_bn": "অ্যাস্ট্রোনমি অলিম্পিয়াডের সমস্যা সমাধানে কাঠামোবদ্ধ প্রস্তুতি।",
+      "slug": "olympiad-prep",
+      "thumbnail": "",
+      "publish_status": "published",
+      "id": "olympiad-prep"
+    },
+    {
+      "title_en": "Observation",
+      "title_bn": "পর্যবেক্ষণ",
+      "description_en": "Practical skywatching techniques and observation workflows.",
+      "description_bn": "প্রায়োগিক আকাশ পর্যবেক্ষণ পদ্ধতি ও ওয়ার্কফ্লো।",
+      "slug": "observation",
+      "thumbnail": "",
+      "publish_status": "published",
+      "id": "observation"
+    },
+    {
+      "title_en": "Cosmology",
+      "title_bn": "কসমোলজি",
+      "description_en": "Origin, evolution, and large-scale structure of the universe.",
+      "description_bn": "মহাবিশ্বের উৎপত্তি, বিবর্তন ও বৃহৎ-স্কেলের গঠন।",
+      "slug": "cosmology",
+      "thumbnail": "",
+      "publish_status": "published",
+      "id": "cosmology"
+    }
+  ],
+  "instructors": [
+    {
+      "id": "instructor-1",
+      "name": "Dr. Farhana Ahmed",
+      "bio": "Astrophysics mentor focused on making complex concepts simple.",
+      "specialization": "Stellar Evolution"
+    },
+    {
+      "id": "instructor-2",
+      "name": "Tanvir Hasan",
+      "bio": "Olympiad trainer with practical astronomy teaching experience.",
+      "specialization": "Observational Astronomy"
+    },
+    {
+      "id": "instructor-3",
+      "name": "Syeda Tasnuva Jahan",
+      "bio": "Theoretical physicist and galaxy evolution researcher guiding advanced learners through modern galaxy science.",
+      "specialization": "Galaxy Evolution"
+    }
+  ],
+  "events": [
+    {
+      "title_en": "Night Sky Observation Camp",
+      "slug": "night-sky-observation-camp",
+      "title_bn": "নাইট স্কাই অবজারভেশন ক্যাম্প",
+      "description_en": "Join a guided observation session with live constellation mapping and telescope practice.",
+      "description_bn": "লাইভ নক্ষত্রমণ্ডল ম্যাপিং ও টেলিস্কোপ অনুশীলনসহ গাইডেড পর্যবেক্ষণ সেশন।",
+      "banner": "",
+      "event_date": "2026-12-07T09:49:06.841Z",
+      "registration_fee": 500,
+      "max_participants": 120,
+      "registered_count": 0,
+      "publish_status": "published",
+      "id": "night-sky-observation-camp"
+    },
+    {
+      "title_en": "Astronomy Olympiad Strategy Session",
+      "slug": "astronomy-olympiad-strategy-session",
+      "title_bn": "অ্যাস্ট্রোনমি অলিম্পিয়াড স্ট্র্যাটেজি সেশন",
+      "description_en": "Focused strategy session for olympiad candidates with mock problem walkthroughs.",
+      "description_bn": "অলিম্পিয়াড শিক্ষার্থীদের জন্য মক সমস্যা সমাধানসহ কৌশলভিত্তিক সেশন।",
+      "banner": "",
+      "event_date": "2026-12-15T09:49:06.847Z",
+      "registration_fee": 0,
+      "max_participants": 200,
+      "registered_count": 0,
+      "publish_status": "published",
+      "id": "astronomy-olympiad-strategy-session"
+    }
+  ],
+  "blogs": [
+    {
+      "title_en": "Kalpana Chawla: The Astronaut Lost to Space",
+      "slug": "kalpana-chawla-the-astronaut-lost-to-space",
+      "tags": [
+        "biography",
+        "nasa",
+        "spaceflight",
+        "astronaut"
+      ],
+      "id": "kalpana-chawla-the-astronaut-lost-to-space",
+      "category_name": "Space",
+      "category_slug": "space",
+      "author_name": "Editorial Team",
+      "thumbnail": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+01",
+      "excerpt_en": "Kalpana Chawla was born on March 17, 1962, in Karnal, Haryana, India. She was the youngest of four siblings. During summer nights on the rooftop, she would gaze in wonder at the stars glittering across the sky.",
+      "content_blocks": [
+        {
+          "type": "text",
+          "value_en": "Kalpana Chawla was born on March 17, 1962, in Karnal, Haryana, India. She was the youngest of four siblings. During summer nights on the rooftop, she would gaze in wonder at the stars glittering across the sky."
+        },
+        {
+          "type": "text",
+          "value_en": "Born in Karnal, Chawla was fascinated by flight from childhood. She held multiple pilot licenses, including licenses for airplanes, gliders, and seaplanes."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+01"
+        },
+        {
+          "type": "heading",
+          "value_en": "Education",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "Undergraduate studies: Kalpana completed her schooling at Tagore Bal Niketan Senior Secondary School in Karnal and passed class twelve in 1978. Her dream was to study engineering, but her father believed teaching or medicine were better choices for girls. Kalpana stayed firm and refused to study anything other than engineering."
+        },
+        {
+          "type": "text",
+          "value_en": "With her mother's support, she finally received permission to pursue that dream and enrolled at Punjab Engineering College in Chandigarh. In 1982, she completed her bachelor's degree in aeronautical engineering, ranked third in her class, and became the first female graduate from that college."
+        },
+        {
+          "type": "text",
+          "value_en": "Postgraduate studies: Because of her excellent results and her active involvement with the college's Aero and Astro Society, she easily earned the opportunity to study for a master's degree in aerospace engineering at the University of Texas in the United States. Recalling her childhood in an interview, she said,"
+        },
+        {
+          "type": "text",
+          "value_en": "We used to ask our father to take us on airplane rides, and he would take us on Pushpak and toy planes. I think that is what connected me to aerospace engineering."
+        },
+        {
+          "type": "text",
+          "value_en": "She earned her first master's degree from the University of Texas in 1984. She later completed a second master's degree in aerospace engineering at the University of Colorado Boulder in 1986."
+        },
+        {
+          "type": "text",
+          "value_en": "PhD: She finished her doctoral studies in 1988 and earned a PhD."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+02"
+        },
+        {
+          "type": "text",
+          "value_en": "In her personal life, Kalpana married French citizen Jean-Pierre Harrison in 1983. They had no children. She became a United States citizen in 1991."
+        },
+        {
+          "type": "text",
+          "value_en": "After completing her PhD in 1988, Chawla joined NASA's Ames Research Center, where she specialized in computational fluid dynamics for aircraft. She later continued aerodynamics research in the private sector. NASA selected her as an astronaut in late 1994, and she began astronaut training in 1995."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+03"
+        },
+        {
+          "type": "text",
+          "value_en": "Alongside spaceflight preparation, astronauts also work on ground-based technical projects. Chawla contributed to the development of the Robotic Situational Awareness Display, a tool that helped astronauts operate robotic arms. She also tested Space Shuttle control software."
+        },
+        {
+          "type": "text",
+          "value_en": "Kalpana Chawla spent more than thirty days in space across two Space Shuttle missions. Her talent and intelligence quickly earned her a place in human spaceflight."
+        },
+        {
+          "type": "heading",
+          "value_en": "First Space Mission",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "She first received the opportunity to join a space mission in 1996, and that marked the beginning of her first journey into space. On November 19, 1997, she flew aboard Space Shuttle Columbia with six other astronauts from Kennedy Space Center. NASA named the mission STS-87, the shuttle's twenty-fourth flight. In orbit, the crew circled Earth 252 times and traveled about 16.2 million miles. One of their main tasks was to send microgravity research data back to mission control. During STS-87, Chawla was responsible for deploying the Spartan satellite, which malfunctioned and later had to be recovered during a spacewalk by Winston Scott and Takao Doi. A five-month NASA investigation later cleared her, pointing instead to software-interface problems and procedural gaps between the crew and ground control. After the mission, she was assigned a technical role in the Astronaut Office to support space-station work."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+04"
+        },
+        {
+          "type": "heading",
+          "value_en": "Second Space Mission and Death",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "In 2000, she was selected again as a mission specialist for STS-107, the final mission of Space Shuttle Columbia. The mission had originally been expected to launch in January 2001, but repeated delays pushed the launch to 2003 from Kennedy Space Center. The shuttle spent 15 days and 22 hours in space. Just 81.7 seconds after liftoff, it suffered serious damage when a piece of foam struck the left wing, even though the mission itself continued."
+        },
+        {
+          "type": "text",
+          "value_en": "As difficult as it is to hear, that is one of the harsh realities of spaceflight: once a spacecraft leaves Earth, there is often nothing anyone can do if a catastrophic failure begins."
+        },
+        {
+          "type": "text",
+          "value_en": "On February 1, 2003, Columbia was scheduled to land at 7:46 p.m. Indian time on Runway 33 of the Shuttle Landing Facility. After spending 15 days, 22 hours, and 32 seconds in space, the shuttle was approaching what should have been a safe return through Earth's atmosphere."
+        },
+        {
+          "type": "text",
+          "value_en": "At around 7:10 p.m., Columbia entered the atmosphere, but superheated air began rushing through the damaged area in the wing. The unbearable heat caused the astronauts to lose consciousness, and the shuttle's systems gradually failed. Within minutes, around 7:30 p.m., Columbia broke apart in a fiery explosion and fell over Texas like a shower of meteors. Although STS-107 did not end successfully, Kalpana Chawla and her crewmates earned lasting honor. Their sudden deaths were heartbreaking, but their sacrifice was not in vain."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/0f172a/e2e8f0/png?text=Kalpana+Chawla+05"
+        },
+        {
+          "type": "heading",
+          "value_en": "Honors",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "She was posthumously awarded the Congressional Space Medal of Honor."
+        },
+        {
+          "type": "text",
+          "value_en": "Several roads, universities, institutions, and scholarships were named in Kalpana Chawla's honor. One of the seven peaks in the Columbia Hills was also named after her."
+        },
+        {
+          "type": "text",
+          "value_en": "According to her last wish, her cremated remains were scattered in Zion National Park in Utah."
+        },
+        {
+          "type": "text",
+          "value_en": "NASA dedicated a supercomputer to Kalpana Chawla."
+        }
+      ]
+    },
+    {
+      "title_en": "Exploring the Mystery of Nebulae: A Cosmic Wonder",
+      "slug": "exploring-the-mystery-of-nebulae-a-cosmic-wonder",
+      "tags": [
+        "nebula",
+        "astronomy",
+        "deep-sky",
+        "stargazing"
+      ],
+      "id": "exploring-the-mystery-of-nebulae-a-cosmic-wonder",
+      "category_name": "Space",
+      "category_slug": "space",
+      "author_name": "Editorial Team",
+      "thumbnail": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+01",
+      "excerpt_en": "When we look up at the night sky, it is hard not to be captivated by the breathtaking beauty and endless scale of the universe. Among the countless celestial objects that decorate the cosmos, nebulae stand out as some of the most enchanting and mysterious wonders. These vast clouds of gas and dust scattered across space reveal the remarkable processes of stellar birth and death, offering astronomers and skywatchers a canvas of vivid colors and otherworldly shapes.",
+      "content_blocks": [
+        {
+          "type": "text",
+          "value_en": "When we look up at the night sky, it is hard not to be captivated by the breathtaking beauty and endless scale of the universe. Among the countless celestial objects that decorate the cosmos, nebulae stand out as some of the most enchanting and mysterious wonders. These vast clouds of gas and dust scattered across space reveal the remarkable processes of stellar birth and death, offering astronomers and skywatchers a canvas of vivid colors and otherworldly shapes."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+01"
+        },
+        {
+          "type": "heading",
+          "value_en": "What Exactly Is a Nebula?",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "A nebula is a giant cloud of dust and gas in space. Some nebulae come from gas and dust thrown out by the explosion of a dying star, or supernova. Others are regions where new stars are beginning to form. That is why some nebulae are called stellar nurseries."
+        },
+        {
+          "type": "text",
+          "value_en": "The word nebula comes from the Greek word for cloud. Nebulae appear in many shapes and fascinate people who observe and photograph deep-sky objects. Most nebulae are enormous, and some stretch hundreds of light-years across. They do contain mass and are denser than the space around them, yet many are still less dense than even the strongest vacuum we can create on Earth. Nebulae are usually made mostly of hydrogen and helium, the most common and stable elements in the universe. A nebula can also form when a star goes through major changes, such as excessive fusion in its core."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+02"
+        },
+        {
+          "type": "text",
+          "value_en": "Nebulae are generally grouped into four major classes. Most belong to the diffuse nebula category, meaning they have no sharply defined boundaries. Based on how they behave in visible light, they can be divided further into emission nebulae and reflection nebulae."
+        },
+        {
+          "type": "heading",
+          "value_en": "What Is a Nebula Made Of?",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "Nebulae are known for their beautiful and intricate patterns, and those patterns are made from different forms of interstellar matter. These clouds are composed primarily of gas, dust, and plasma, all leftovers of stellar processes such as hydrogen fusion inside stars, stellar winds, and supernova explosions."
+        },
+        {
+          "type": "text",
+          "value_en": "The composition of a nebula can vary widely depending on its age, location, and physical conditions. Some are dominated by hydrogen, while others contain significant amounts of helium, carbon, nitrogen, and oxygen. The gas and dust in nebulae can also be ionized, meaning atoms have lost or gained electrons. That ionization causes light to be emitted at different wavelengths, producing the characteristic colors and patterns we observe. Overall, nebulae are a fascinating subject for astronomers and astrophysicists because they offer important clues about the history and evolution of the universe."
+        },
+        {
+          "type": "heading",
+          "value_en": "Why Do Nebulae Form?",
+          "level": 2
+        },
+        {
+          "type": "text",
+          "value_en": "Basically, a nebula forms when parts of interstellar matter undergo gravitational collapse. Mutual gravitational attraction pulls material together in space and creates dense regions. Stars can begin forming in the centers of those collapsing clouds. Ultraviolet ionizing radiation makes the gas around these stars visible at optical wavelengths, the light our eyes can detect. Some of these structures can stretch hundreds of light-years across."
+        },
+        {
+          "type": "text",
+          "value_en": "The universe is not empty. Outer space contains the interstellar medium, or ISM, which is made mainly of gas and dust. About 99 percent of the ISM is gas, and roughly 75 percent of its mass is hydrogen while the remaining 25 percent is helium. Interstellar gas includes neutral atoms and molecules as well as charged particles such as ions and electrons. Its average density is only about one atom per cubic centimeter, which is extremely thin. Even so, across the enormous distances between stars, the total amount of matter adds up. Eventually, with enough gravitational attraction inside a cloud, that material can gather together and continue collapsing."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+03"
+        },
+        {
+          "type": "heading",
+          "value_en": "The Four Main Types of Nebulae",
+          "level": 2
+        },
+        {
+          "type": "heading",
+          "value_en": "1. Emission Nebula",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "Also known as stellar nurseries, these huge concentrations of hydrogen gas are pulled together by gravity into astonishing structures such as the Pillars of Creation inside the Eagle Nebula."
+        },
+        {
+          "type": "text",
+          "value_en": "In these star-forming regions, gas, dust, and other matter gather into dense zones. As density increases, the region becomes hot enough to form stars. The leftover material is then believed to form planets and other planetary-system objects. Emission nebulae radiate light from ionized gas and are often called H II regions because they are largely made of ionized hydrogen. The Orion Nebula is a classic emission nebula and star-forming region."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+04",
+          "caption_en": "The Orion Nebula is a perfect example of a star-forming region, or stellar nursery."
+        },
+        {
+          "type": "text",
+          "value_en": "It is not only one of the brightest nebulae in our sky, it is also one of the most active star-forming regions in our galaxy. It can be observed in close detail even with a small telescope. It spans an area about twice the diameter of the full Moon. As gravity continues to pull material together, the region becomes hot enough to form new stars. In the same way our solar system formed, the remaining material may become planets orbiting those stars."
+        },
+        {
+          "type": "text",
+          "value_en": "The Orion Nebula is an emission nebula and a star-forming region. It is one of the most active stellar nurseries in our galaxy and can be observed easily through a small telescope."
+        },
+        {
+          "type": "heading",
+          "value_en": "2. Planetary Nebula",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "When early astronomers observed these round, compact nebulae in the night sky, they thought they must be planets. In reality, planetary nebulae have nothing to do with planets."
+        },
+        {
+          "type": "text",
+          "value_en": "A planetary nebula forms when a star dies and creates dramatic glowing structures of cosmic gas. Famous examples in the night sky include the Ring Nebula, the Dumbbell Nebula, and the Helix Nebula."
+        },
+        {
+          "type": "text",
+          "value_en": "A planetary nebula marks the final stage in the life of a low-mass star. This is called the red giant phase, when the star slowly sheds its outer layers because of helium flashes in its interior. As the star loses enough material, its temperature rises. The ultraviolet radiation it emits then ionizes the surrounding material that has been cast off."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+05",
+          "caption_en": "The Dumbbell Nebula photographed using a camera and telescope."
+        },
+        {
+          "type": "heading",
+          "value_en": "3. Supernova Remnant",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "A supernova remnant is the aftermath of a cosmic explosion that has scattered material from a star across a vast region of space. Those remains form a nebula and create some of the most astonishing structures in the universe."
+        },
+        {
+          "type": "text",
+          "value_en": "Some nebulae are formed by supernova explosions and are therefore classified as supernova remnants. In such cases, short-lived stars explode in their cores and blow away their outer layers."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+06",
+          "caption_en": "The Eastern Veil Nebula is a supernova remnant."
+        },
+        {
+          "type": "text",
+          "value_en": "This kind of explosion leaves behind a compact object, such as a neutron star, along with clouds of gas and dust ionized by the energy of the blast. The Veil Nebula is a prime example of a supernova remnant, as seen in this image captured from a backyard with a small telescope. The Veil Nebula contains several filamentary structures, including Pickering's Triangle."
+        },
+        {
+          "type": "heading",
+          "value_en": "4. Dark Nebula",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "A dark nebula is a cloud of gas and dust revealed because it blocks the bright stellar regions behind it. Against a luminous background, these nebulae appear as striking silhouettes with beautiful shapes and structures."
+        },
+        {
+          "type": "text",
+          "value_en": "Opaque clouds known as dark nebulae do not emit visible radiation and are not illuminated by stars, but they block the light of bright objects behind them. Like emission and reflection nebulae, dark nebulae are also sources of infrared emission, mainly because of the dust they contain."
+        },
+        {
+          "type": "text",
+          "value_en": "Examples of dark nebulae include the Coalsack Nebula and the Horsehead Nebula. This kind of nebula is made of dense dust clouds that block the bright emission gas behind them. Some deep-sky objects combine different kinds of nebula in a single system. A leading example is the Trifid Nebula, which contains an emission nebula, a reflection nebula, and a dark nebula all at once. It is a perfect example of a complex combination nebula."
+        },
+        {
+          "type": "image",
+          "url": "https://placehold.co/1600x900/111827/f8fafc/png?text=Nebula+Study+07",
+          "caption_en": "The Horsehead Nebula is probably one of the most iconic dark nebulae in the night sky."
+        },
+        {
+          "type": "text",
+          "value_en": "With their mesmerizing colors and intricate structures, nebulae capture our imagination and push the boundaries of our knowledge of the universe. They remind us of the vastness and interconnected nature of the cosmos. Whenever we look up at the night sky, the splendor of nebulae sparks curiosity and fuels the desire to explore. In their ever-changing forms, they invite us into an endless journey of discovery and wonder beyond imagination."
+        }
+      ]
+    },
+    {
+      "title_en": "How Did the Moon Form?",
+      "slug": "how-did-the-moon-form",
+      "tags": [
+        "moon",
+        "planetary-science",
+        "giant-impact",
+        "artemis"
+      ],
+      "id": "how-did-the-moon-form",
+      "category_name": "Space",
+      "category_slug": "space",
+      "author_name": "Editorial Team",
+      "excerpt_en": "I am sure that, like me, at least a small fraction of people have spent long stretches staring in awe at the Moon on a luminous night while listening to the distant hum of highway traffic or the quiet rhythm of the evening. Just thinking about it creates an irresistible sense of wonder: beyond Earth, a beautiful object sits proudly in the darkness as a source of light. But how did this graceful Moon come into being? Many people say it formed after a collision between Earth and another celestial body. But is that really the full story?",
+      "content_blocks": [
+        {
+          "type": "text",
+          "value_en": "I am sure that, like me, at least a small fraction of people have spent long stretches staring in awe at the Moon on a luminous night while listening to the distant hum of highway traffic or the quiet rhythm of the evening. Just thinking about it creates an irresistible sense of wonder: beyond Earth, a beautiful object sits proudly in the darkness as a source of light. But how did this graceful Moon come into being? Many people say it formed after a collision between Earth and another celestial body. But is that really the full story?"
+        },
+        {
+          "type": "text",
+          "value_en": "There are many theories about the Moon's origin, both impact-based and non-impact. The capture theory says Earth's strong gravity pulled in a rocky body that formed elsewhere in the Solar System and trapped it in orbit, creating what we now know as Luna, Earth's moon. However, bodies captured this way are often irregular in shape rather than round like the Moon."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Capture Theory",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "According to the fission theory, Earth was once spinning so fast that some of its material broke away, became the Moon, and began orbiting the planet. But if the Moon had formed elsewhere and was later captured by Earth's gravity, its composition should be very different from Earth's. In reality, the Earth and Moon are quite similar in composition. Likewise, if the Moon formed at the same time as Earth, or split away from it, its mineral types and ratios should closely match Earth's. They are indeed very similar, but not perfectly identical. That is why the most widely accepted explanation today is the Giant Impact theory."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Fission Theory",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "Before the Earth-Moon system existed, there may have been a proto-Earth and a roughly Mars-sized planet called Theia. According to the Giant Impact theory, Theia collided with Earth and blasted vaporized material from Earth's crust into space. Gravity then pulled the debris together to form a moon that is proportionally one of the largest in the Solar System relative to its host planet."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Giant Impact",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "This model explains why the Moon is made mostly of lighter material and is less dense than Earth. The material that formed it likely came from Earth's crust, while the rocky core remained largely untouched. Because the debris collected around the remains of Theia's core, it would have concentrated near Earth's orbital plane. That is one reason the Moon travels along a path similar to the one the Sun appears to follow across our sky."
+        },
+        {
+          "type": "text",
+          "value_en": "Although this is the most popular theory, it also has challenges. Most models suggest that more than 60 percent of the Moon should be made of material from Theia. But rock samples brought back by the Apollo missions suggest otherwise."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Lunar Rock",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "According to astrophysicist Alessandra Mastrobuono-Battisti of the Israel Institute of Technology in Haifa, apart from a few compositional differences, the Earth and Moon are almost twins. This finding casts a long shadow over simple Giant Impact models. In 2017, Israeli researchers proposed an alternative impact scenario suggesting that the Moon could be the result of many small collisions. In this picture, each collision creates a debris disk around the proto-Earth, which then forms a moonlet. Those moonlets migrate outward tidally and later merge into the Moon. Such sub-lunar moonlets could have been a common result of impacts on the proto-Earth in the early Solar System. Their efficient merger after multiple impacts may explain why Earth and the Moon ended up with such similar compositions."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Multiple Impact Theory",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "There is another possibility called the co-formation theory. In 2012, Robin Canup of the Southwest Research Institute in Texas proposed that Earth and the Moon formed at the same time, when two enormous bodies about five times the size of Mars crashed into each other. As NASA explained, after the collision the two similar-sized bodies collided again and formed a proto-Earth surrounded by a disk from which the Moon emerged."
+        },
+        {
+          "type": "heading",
+          "value_en": "Figure: Co-formation (Before Collision, During the Formation of Earth)",
+          "level": 3
+        },
+        {
+          "type": "text",
+          "value_en": "However, research published in Nature Geoscience in 2020 offered another explanation for why Earth and the Moon have such similar compositions. After studying oxygen isotopes in lunar rocks brought back by Apollo astronauts, researchers found a small but important difference compared with Earth's rocks. Samples collected from the deep lunar mantle were much heavier than comparable Earth samples, and their isotopic signatures seemed more representative of Theia, the proto-lunar impactor. This evidence again supports the Giant Impact theory, though it still cannot be considered fully proven because the samples came from only one region of the Moon."
+        },
+        {
+          "type": "text",
+          "value_en": "Many of these theories assume that the Moon formed gradually over months or years as material merged in orbit. But a newer simulation suggests a different possibility: the Moon may have formed almost immediately, within just a few hours, when material from Earth and Theia was launched directly into orbit after the impact. This rapid, single-stage formation model may also help answer other unresolved questions. It could place the Moon in a wide orbit with an interior that was not completely molten, potentially explaining features such as the Moon's tilted orbit and thin crust. It is one of the most intriguing explanations for the Moon's origin."
+        },
+        {
+          "type": "text",
+          "value_en": "So it is clear that the mystery of the Moon's origin is far from settled. Many secrets about our round companion are still hidden. Yet with the rapid advance of science and technology, there is good reason to hope that we will uncover many more answers soon. NASA's upcoming Artemis missions are moving in exactly that direction. To get closer to knowing which theory is correct, scientists will need future lunar samples returned to Earth for study. As researchers gain access to material from other parts of the Moon and from deeper beneath its surface, they will be able to compare real-world data with these simulated scenarios. Whatever the final answer is, the Moon once again reminds us that the universe is a workshop of endless mysteries."
+        }
+      ]
+    }
+  ]
+}

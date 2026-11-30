@@ -148,8 +148,8 @@ export default async function EventDetailPage({
                 {t("events.registered")}: {event.registered_count ?? 0}
               </p>
             </div>
-            <Button className="mt-6 w-full rounded-full bg-primary text-white hover:bg-primary/90">
-              {t("events.registerNow")}
+            <Button disabled className="mt-6 w-full rounded-full bg-primary text-white">
+              {locale === "bn" ? "ডেমোতে নিবন্ধন বন্ধ" : "Registration unavailable in demo"}
             </Button>
           </div>
         </div>
